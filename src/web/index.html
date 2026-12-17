@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yojana Saathi: government schemes in your language</title>
+<meta name="description" content="Describe your need in any Indian language and find the government schemes that fit. Powered only by BharatGen Param 2 Embedding.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader" aria-hidden="true"><div class="pl-in"><span class="hud">Yojana Saathi / index</span><span class="pl-num" id="plNum">000</span><span class="pl-bar"><i id="plBar"></i></span><span class="hud">loading schemes</span></div></div>
+<div class="grain" aria-hidden="true"></div>
+<!-- gooey filter: lets glass droplets melt into the field / button (vanilla port of the Liquid Glass UI idea) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9" result="g"/><feComposite in="SourceGraphic" in2="g" operator="atop"/></filter>
+</svg>
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+<div id="bg3d" aria-hidden="true"></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="bg3d.js"></script>
+
+<header class="top">
+  <a class="brand" href="#" data-view="search"><span class="logo">🪔</span><span>Yojana Saathi</span></a>
+  <div class="right">
+    <div class="reel" id="dateReel" aria-label="Today's date"></div>
+    <nav class="bgroup-glass" role="toolbar" aria-label="Sections">
+      <button class="seg active" data-view="search" data-i18n="nav_search">Search</button>
+      <button class="seg" data-view="browse" data-i18n="nav_all">All schemes</button>
+      <button class="seg" data-view="about" data-i18n="nav_how">How it works</button>
+    </nav>
+    <div class="dd" id="langDD">
+      <button class="dd-trigger glass-btn" aria-haspopup="menu" aria-expanded="false"><span>🌐</span><span id="langCur">English</span><span class="chev">⌄</span></button>
+      <div class="dd-menu" role="menu" hidden></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="view-search" class="view active">
+    <div class="hero" id="hero">
+      <h1 data-i18n="h1">What do you need help with?</h1>
+      <p class="sub" data-i18n="sub">Write in any Indian language.</p>
+    </div>
+
+    <form id="searchForm" class="search-wrap" autocomplete="off">
+      <div class="search glass">
+        <span class="layer-chip" id="layerChip" hidden></span>
+        <textarea id="q" rows="1" maxlength="1000" aria-label="Describe your need"></textarea>
+        <button id="go" class="go" type="submit" aria-label="Search"><span class="arrow">→</span><span class="spinner" hidden></span></button>
+      </div>
+      <div class="droplets" id="droplets" aria-label="Look in one category"></div>
+    </form>
+
+    <div class="countbar">
+      <div class="counter"><span class="num" id="count">0</span> <span class="muted" data-i18n="schemes">schemes</span></div>
+      <div class="tabs" id="levelTabs" role="radiogroup" aria-label="Scheme level">
+        <span class="lens" aria-hidden="true"></span>
+        <button role="radio" data-v="" aria-checked="true" data-i18n="t_all">All</button>
+        <button role="radio" data-v="Central" aria-checked="false" data-i18n="t_central">Central</button>
+        <button role="radio" data-v="State" aria-checked="false" data-i18n="t_state">State</button>
+      </div>
+      <select id="stateSel" class="glass-select" aria-label="Your state"><option value="" data-i18n="all_states">All states</option></select>
+    </div>
+
+    <div id="chips" class="chips"></div>
+
+    <div class="widgets" id="widgets">
+      <div class="gcard glass" role="group" aria-label="Today">
+        <div class="w-top"><b id="wDay"></b><span class="w-big" id="wDate"></span></div>
+        <div class="w-stats"><span><b id="wSchemes">0</b> <span data-i18n="schemes">schemes</span></span><span><b id="wLangs">0</b> langs</span><span><b id="wStates">0</b> states</span></div>
+      </div>
+      <div class="gcard glass wide" role="group" aria-label="Updates">
+        <p class="w-label" data-i18n="updates">Updates</p>
+        <ul class="w-list" id="wUpdates"></ul>
+      </div>
+    </div>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <div id="results" class="results"></div>
+  </section>
+
+  <section id="view-browse" class="view">
+    <div class="hero small"><h2 data-i18n="nav_all">All schemes</h2><p class="sub" id="browseSub"></p></div>
+    <div id="browse" class="browse"></div>
+  </section>
+
+  <section id="view-about" class="view">
+    <article class="glass prose">
+      <h2>How it works</h2>
+      <ol>
+        <li>You describe your situation in your own words, in any Indian language (12 tested) or English. Hinglish works too.</li>
+        <li><b>One call to BharatGen Param 2 Embedding</b> turns your words into a 2048-number meaning vector. This is the <u>only</u> AI model in the product.</li>
+        <li>Every scheme description was embedded with the same model in advance, in Hindi, Tamil, Bengali, Marathi, Telugu, Odia, Assamese and other languages.</li>
+        <li>Your browser compares meanings with cosine similarity, so a Hindi question can find a scheme written only in Tamil.</li>
+        <li>You see the matched passage in its original language and a link to the official portal. Nothing is generated: every word was written by a person.</li>
+      </ol>
+      <h3>Model calls</h3>
+      <table class="calls">
+        <tr><th>When</th><th>Call</th><th>Count</th></tr>
+        <tr><td>Each new search</td><td><code>POST /v1/embeddings</code> · <code>param2-embedding</code></td><td>1</td></tr>
+        <tr><td>Repeat search, filters, tabs, "Similar schemes", interface language</td><td>none (cache, stored vectors, plain rules)</td><td>0</td></tr>
+        <tr><td>Building the index (offline, once)</td><td><code>POST /v1/embeddings</code></td><td>1 per 48 passages</td></tr>
+      </table>
+      <p class="muted">No LLM, re-ranker, translation, speech or other embedding model. Script labels come from Unicode ranges. Interface translations are fixed text written by hand. The glass components are vanilla ports inspired by Liquid Glass UI (MIT).</p>
+      <p id="indexInfo" class="muted"></p>
+    </article>
+  </section>
+</main>
+
+<footer class="foot" data-i18n="foot">Scheme details are summarised from official government portals. Check the official site before you apply.</footer>
+
+<template id="cardTpl">
+  <article class="card glass">
+    <div class="card-top">
+      <h3 class="name"></h3>
+      <span class="match"></span>
+    </div>
+    <p class="benefit"></p>
+    <p class="passage"><span class="plabel"></span><span class="ptext"></span></p>
+    <div class="actions">
+      <button class="action-btn" type="button"><span class="ab-body"><span class="ab-label"></span><span class="ab-spin" hidden></span><span class="ab-check" hidden>✓</span></span><span class="ab-drop">↗</span></button>
+      <button class="linkish more" type="button" data-i18n="more">More</button>
+    </div>
+    <div class="extra" hidden>
+      <p class="elig"></p>
+      <div class="meta"></div>
+      <div class="sub-actions">
+        <button class="linkish similar" type="button" data-i18n="similar">Similar schemes</button>
+        <button class="linkish langs" type="button" data-i18n="otherlangs">Other languages</button>
+        <a class="linkish share" target="_blank" rel="noopener" data-i18n="share">Share on WhatsApp</a>
+      </div>
+      <div class="drawer"></div>
+    </div>
+  </article>
+</template>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

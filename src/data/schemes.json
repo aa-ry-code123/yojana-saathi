@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "pm-kisan",
+  "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "category": "Agriculture",
+  "benefit": "Rs 6,000 per year in three instalments of Rs 2,000 paid directly into the bank account",
+  "eligibility": "Landholding farmer families; income-tax payers, institutional landholders and certain professionals are excluded",
+  "url": "https://pmkisan.gov.in",
+  "texts": {
+   "en": "PM-KISAN gives direct cash support to farmer families who own cultivable land. Rs 6,000 a year is sent straight to your bank account in three instalments of Rs 2,000 to help with seeds, fertiliser and other farm costs. Register on the PM-KISAN portal, at a Common Service Centre or through your patwari/agriculture office, and complete e-KYC with Aadhaar.",
+   "hi": "पीएम-किसान योजना उन किसान परिवारों के लिए है जिनके नाम पर खेती की ज़मीन है। सरकार हर साल 6,000 रुपये तीन किस्तों में सीधे आपके बैंक खाते में भेजती है, ताकि बीज, खाद और खेती का खर्च चल सके। पीएम-किसान पोर्टल, नज़दीकी जन सेवा केंद्र या पटवारी/कृषि कार्यालय से पंजीकरण करें और आधार से ई-केवाईसी पूरा करें।"
+  }
+ },
+ {
+  "id": "pmfby",
+  "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "category": "Insurance",
+  "benefit": "Crop insurance against drought, flood, pests and natural disasters at a low farmer premium (2% kharif, 1.5% rabi, 5% commercial/horticulture crops)",
+  "eligibility": "All farmers growing notified crops in notified areas, including tenant farmers and sharecroppers",
+  "url": "https://pmfby.gov.in",
+  "texts": {
+   "en": "PMFBY protects farmers when crops are damaged by drought, flood, hailstorm, pests or other natural calamities. The farmer pays only a small premium, the government pays the rest, and claim money comes into the bank account. Loanee farmers are usually enrolled through their bank; others can apply at a bank, CSC or the PMFBY portal before the season's cut-off date.",
+   "hi": "फसल बीमा योजना सूखा, बाढ़, ओले, कीट या किसी भी प्राकृतिक आपदा से फसल खराब होने पर किसान के नुकसान की भरपाई करती है। किसान को बहुत कम प्रीमियम देना होता है, बाकी सरकार देती है, और दावे का पैसा सीधे बैंक खाते में आता है। बैंक, जन सेवा केंद्र या PMFBY पोर्टल पर बुवाई के मौसम की आखिरी तारीख से पहले आवेदन करें।"
+  }
+ },
+ {
+  "id": "kisan-credit-card",
+  "name": "Kisan Credit Card (KCC)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Agriculture & Farmers Welfare / Department of Financial Services",
+  "category": "Agriculture",
+  "benefit": "Easy short-term crop loans at concessional interest, with extra interest relief for timely repayment; also covers animal husbandry and fisheries",
+  "eligibility": "Farmers (owners or tenants), sharecroppers, farmer groups, livestock farmers and fishers",
+  "url": "https://agriwelfare.gov.in",
+  "texts": {
+   "en": "The Kisan Credit Card gives farmers a ready credit limit from the bank for seeds, fertiliser, pesticides and other farming costs, so they do not have to borrow from moneylenders at high interest. Interest is concessional and prompt repayment earns extra interest relief. Dairy, poultry and fish farmers can also get it. Apply at any bank branch with land records and identity proof.",
+   "pa": "ਕਿਸਾਨ ਕ੍ਰੈਡਿਟ ਕਾਰਡ ਨਾਲ ਕਿਸਾਨ ਬੀਜ, ਖਾਦ, ਦਵਾਈਆਂ ਅਤੇ ਖੇਤੀ ਦੇ ਹੋਰ ਖਰਚਿਆਂ ਲਈ ਬੈਂਕ ਤੋਂ ਸਸਤੇ ਵਿਆਜ 'ਤੇ ਕਰਜ਼ਾ ਲੈ ਸਕਦੇ ਹਨ, ਸ਼ਾਹੂਕਾਰ ਕੋਲ ਜਾਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਸਮੇਂ ਸਿਰ ਕਰਜ਼ਾ ਮੋੜਨ 'ਤੇ ਵਿਆਜ ਵਿੱਚ ਹੋਰ ਛੋਟ ਮਿਲਦੀ ਹੈ। ਪਸ਼ੂ ਪਾਲਕ ਅਤੇ ਮੱਛੀ ਪਾਲਕ ਵੀ ਇਹ ਕਾਰਡ ਲੈ ਸਕਦੇ ਹਨ। ਜ਼ਮੀਨ ਦੇ ਕਾਗਜ਼ ਅਤੇ ਪਛਾਣ ਪੱਤਰ ਲੈ ਕੇ ਕਿਸੇ ਵੀ ਬੈਂਕ ਸ਼ਾਖਾ ਵਿੱਚ ਅਰਜ਼ੀ ਦਿਓ।"
+  }
+ },
+ {
+  "id": "soil-health-card",
+  "name": "Soil Health Card Scheme",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "category": "Agriculture",
+  "benefit": "Free soil testing and a card with crop-wise fertiliser and nutrient recommendations",
+  "eligibility": "All farmers",
+  "url": "https://soilhealth.dac.gov.in",
+  "texts": {
+   "en": "The Soil Health Card scheme tests the soil of your farm free of cost and gives you a card showing its nutrient status. The card tells you which fertilisers to use and how much, so you save money and get better yields. Contact your local agriculture office or Krishi Vigyan Kendra to get your soil sample tested.",
+   "kn": "ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಯೋಜನೆಯಲ್ಲಿ ನಿಮ್ಮ ಹೊಲದ ಮಣ್ಣನ್ನು ಉಚಿತವಾಗಿ ಪರೀಕ್ಷಿಸಿ ಒಂದು ಕಾರ್ಡ್ ನೀಡಲಾಗುತ್ತದೆ. ಯಾವ ಗೊಬ್ಬರವನ್ನು ಎಷ್ಟು ಹಾಕಬೇಕು ಎಂದು ಆ ಕಾರ್ಡ್ ತಿಳಿಸುತ್ತದೆ, ಇದರಿಂದ ಗೊಬ್ಬರದ ಖರ್ಚು ಕಡಿಮೆಯಾಗಿ ಬೆಳೆ ಹೆಚ್ಚುತ್ತದೆ. ಹತ್ತಿರದ ಕೃಷಿ ಇಲಾಖೆ ಕಚೇರಿ ಅಥವಾ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು ಸಂಪರ್ಕಿಸಿ."
+  }
+ },
+ {
+  "id": "pm-kusum",
+  "name": "PM-KUSUM (Solar Pumps for Farmers)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of New and Renewable Energy",
+  "category": "Agriculture",
+  "benefit": "Large subsidy to install standalone solar irrigation pumps or solarise existing grid-connected pumps",
+  "eligibility": "Individual farmers, farmer groups, cooperatives and FPOs as per state implementation",
+  "url": "https://pmkusum.mnre.gov.in",
+  "texts": {
+   "en": "PM-KUSUM helps farmers install solar-powered irrigation pumps and solarise existing pumps with a large government subsidy. Farmers save on diesel and electricity, can irrigate during the day, and in some components can sell surplus solar power. Apply through your state's renewable energy or agriculture department.",
+   "gu": "પીએમ-કુસુમ યોજના હેઠળ ખેડૂતોને સિંચાઈ માટે સોલાર પંપ લગાવવા સરકાર મોટી સબસિડી આપે છે. આથી ડીઝલ અને વીજળીનો ખર્ચ બચે છે, દિવસે પાણી આપી શકાય છે અને વધારાની વીજળી વેચવાની તક પણ મળે છે. તમારા રાજ્યના ઊર્જા વિભાગ કે કૃષિ વિભાગ મારફતે અરજી કરો."
+  }
+ },
+ {
+  "id": "enam",
+  "name": "e-NAM (National Agriculture Market)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "category": "Agriculture",
+  "benefit": "Sell produce online to buyers across linked mandis with transparent prices and online payment",
+  "eligibility": "Farmers, FPOs and traders registered at e-NAM linked mandis",
+  "url": "https://enam.gov.in",
+  "texts": {
+   "en": "e-NAM is an online trading platform that links agricultural mandis across India. Farmers can sell their produce to more buyers, see prices clearly and receive payment online. Register at your nearest e-NAM linked mandi or on the e-NAM portal or app.",
+   "mr": "ई-नाम ही देशभरातील बाजार समित्यांना जोडणारी ऑनलाइन शेतमाल बाजारपेठ आहे. यामुळे शेतकऱ्यांना आपला माल जास्त व्यापाऱ्यांना विकता येतो, भाव स्पष्ट दिसतात आणि पैसे थेट ऑनलाइन मिळतात. जवळच्या ई-नाम जोडलेल्या बाजार समितीत किंवा ई-नाम ॲपवर नोंदणी करा."
+  }
+ },
+ {
+  "id": "ab-pmjay",
+  "name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Health & Family Welfare (National Health Authority)",
+  "category": "Health",
+  "benefit": "Free cashless hospital treatment up to Rs 5 lakh per family per year at empanelled public and private hospitals",
+  "eligibility": "Poor and vulnerable families identified from SECC data and other lists notified by states",
+  "url": "https://pmjay.gov.in",
+  "texts": {
+   "en": "Ayushman Bharat PM-JAY gives free treatment for serious illnesses and surgeries to poor families. Each eligible family gets cover of up to Rs 5 lakh a year for hospital treatment at government and empanelled private hospitals, with nothing to pay at the hospital. Check your name and get your Ayushman Card at a CSC, the hospital's Ayushman Mitra desk or the Ayushman app.",
+   "hi": "आयुष्मान भारत योजना में गरीब परिवारों को बड़ी बीमारी और ऑपरेशन का इलाज मुफ्त मिलता है। हर पात्र परिवार को साल में 5 लाख रुपये तक का इलाज सरकारी और जुड़े हुए निजी अस्पतालों में बिना पैसे दिए होता है। अपना नाम जाँचें और आयुष्मान कार्ड जन सेवा केंद्र, अस्पताल के आयुष्मान मित्र या आयुष्मान ऐप से बनवाएँ।"
+  }
+ },
+ {
+  "id": "janani-suraksha-yojana",
+  "name": "Janani Suraksha Yojana (JSY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Health & Family Welfare",
+  "category": "Health",
+  "benefit": "Cash assistance to mothers for delivering in a government or accredited health facility",
+  "eligibility": "Pregnant women, with focus on poor and SC/ST families; wider coverage in low-performing states",
+  "url": "https://nhm.gov.in",
+  "texts": {
+   "en": "Janani Suraksha Yojana encourages pregnant women to give birth in a hospital instead of at home, to keep mother and baby safe. The mother receives cash assistance in her bank account after delivering at a government or accredited facility. Contact your ASHA worker, ANM or nearest government health centre to register the pregnancy.",
+   "or": "ଜନନୀ ସୁରକ୍ଷା ଯୋଜନା ଗର୍ଭବତୀ ମହିଳାମାନଙ୍କୁ ଘରେ ନୁହେଁ, ହସ୍ପିଟାଲରେ ପ୍ରସବ କରିବାକୁ ଉତ୍ସାହିତ କରେ, ଯାହାଦ୍ୱାରା ମା ଓ ଶିଶୁ ସୁରକ୍ଷିତ ରହନ୍ତି। ସରକାରୀ ବା ସ୍ୱୀକୃତ ହସ୍ପିଟାଲରେ ପ୍ରସବ ପରେ ମାଙ୍କ ବ୍ୟାଙ୍କ ଖାତାକୁ ଟଙ୍କା ଦିଆଯାଏ। ଗର୍ଭ ପଞ୍ଜିକରଣ ପାଇଁ ଗାଁର ଆଶା ଦିଦି ବା ନିକଟସ୍ଥ ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରରେ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+  }
+ },
+ {
+  "id": "pmmvy",
+  "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Women & Child Development",
+  "category": "Women & Child",
+  "benefit": "Rs 5,000 for the first child; Rs 6,000 for the second child if it is a girl, paid to the bank account",
+  "eligibility": "Pregnant and lactating women, excluding those in regular government/PSU jobs or receiving similar benefits",
+  "url": "https://pmmvy.wcd.gov.in",
+  "texts": {
+   "en": "Pradhan Mantri Matru Vandana Yojana gives cash support to pregnant women and new mothers so they can rest and eat well before and after delivery. Rs 5,000 is given for the first child, and Rs 6,000 for the second child if it is a girl, directly into the bank account. Register at the anganwadi centre, health facility or on the PMMVY portal.",
+   "hi": "प्रधानमंत्री मातृ वंदना योजना गर्भवती और नई माँ को आर्थिक मदद देती है, ताकि वह प्रसव से पहले और बाद में आराम कर सके और अच्छा खाना खा सके। पहले बच्चे पर 5,000 रुपये और दूसरी संतान बेटी होने पर 6,000 रुपये सीधे बैंक खाते में आते हैं। आंगनवाड़ी केंद्र, स्वास्थ्य केंद्र या PMMVY पोर्टल पर पंजीकरण कराएँ।"
+  }
+ },
+ {
+  "id": "jan-aushadhi",
+  "name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (Jan Aushadhi Kendras)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Chemicals & Fertilizers (Department of Pharmaceuticals)",
+  "category": "Health",
+  "benefit": "Quality generic medicines at much lower prices than branded medicines",
+  "eligibility": "Open to everyone",
+  "url": "https://janaushadhi.gov.in",
+  "texts": {
+   "en": "Jan Aushadhi Kendras sell good-quality generic medicines at much lower prices than branded ones. Anyone can buy here, and it greatly helps families buying medicines every month for diabetes, blood pressure and other long-term illnesses. Find the nearest Kendra on the Jan Aushadhi Sugam app or website.",
+   "ta": "மக்கள் மருந்தகம் (ஜன் ஔஷதி கேந்திரா) மூலம் தரமான ஜெனரிக் மருந்துகள் பிராண்ட் மருந்துகளை விட மிகக் குறைந்த விலையில் கிடைக்கின்றன. சர்க்கரை நோய், ரத்த அழுத்தம் போன்ற நீண்டகால நோய்களுக்கு மாதந்தோறும் மருந்து வாங்கும் குடும்பங்களுக்கு இது பெரிய சேமிப்பு. யார் வேண்டுமானாலும் வாங்கலாம்; அருகிலுள்ள கடையை ஜன் ஔஷதி சுகம் செயலியில் தேடலாம்."
+  }
+ },
+ {
+  "id": "pmay-g",
+  "name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Rural Development",
+  "category": "Housing",
+  "benefit": "Financial assistance to build a pucca house (Rs 1.2 lakh in plains, Rs 1.3 lakh in hilly/difficult areas), plus MGNREGA wage days and toilet support",
+  "eligibility": "Rural homeless families or those living in kutcha/dilapidated houses, selected from SECC/Awaas+ lists verified by the Gram Sabha",
+  "url": "https://pmayg.nic.in",
+  "texts": {
+   "en": "PMAY-Gramin helps poor village families who have no house or live in a kutcha, broken house to build a pucca home. Money is paid in instalments directly to the bank account, along with wage support under MGNREGA and help for a toilet. Check your name in the Gram Panchayat housing list or contact the Gram Sachiv or block office.",
+   "hi": "प्रधानमंत्री आवास योजना-ग्रामीण उन गाँव के परिवारों के लिए है जिनके पास घर नहीं है या जो कच्चे, टूटे-फूटे घर में रहते हैं। पक्का घर बनाने के लिए सरकार किस्तों में पैसा सीधे बैंक खाते में देती है, साथ में मनरेगा से मजदूरी और शौचालय के लिए भी मदद मिलती है। अपना नाम ग्राम पंचायत की आवास सूची में जाँचें या ग्राम सचिव/ब्लॉक कार्यालय से संपर्क करें।"
+  }
+ },
+ {
+  "id": "pmay-u",
+  "name": "Pradhan Mantri Awas Yojana - Urban 2.0 (PMAY-U)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Housing & Urban Affairs",
+  "category": "Housing",
+  "benefit": "Support to build or buy an affordable house, affordable rental housing, or interest subsidy on a home loan",
+  "eligibility": "Urban EWS/LIG/MIG families who do not own a pucca house anywhere in India",
+  "url": "https://pmay-urban.gov.in",
+  "texts": {
+   "en": "PMAY-Urban 2.0 helps poor and middle-income families in towns and cities get their own pucca house. Support is available to build on your own land, buy an affordable house, rent affordable housing, or get an interest subsidy on a home loan. Apply on the PMAY-U portal or through your municipality.",
+   "mr": "प्रधानमंत्री आवास योजना-शहरी २.० शहरातील गरीब व मध्यमवर्गीय कुटुंबांना स्वतःचे पक्के घर मिळवण्यासाठी मदत करते. स्वतःच्या जागेवर घर बांधण्यासाठी, परवडणारे घर घेण्यासाठी, भाड्याच्या घरासाठी किंवा गृहकर्जावरील व्याजात सवलतीसाठी मदत मिळते. PMAY-U पोर्टलवर किंवा आपल्या नगरपालिकेत अर्ज करा."
+  }
+ },
+ {
+  "id": "ujjwala",
+  "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Petroleum & Natural Gas",
+  "category": "Food & Utilities",
+  "benefit": "Free LPG connection; under Ujjwala 2.0 first refill and stove also free; subsidy on refills",
+  "eligibility": "Adult women from poor households with no LPG connection in the family",
+  "url": "https://pmuy.gov.in",
+  "texts": {
+   "en": "Pradhan Mantri Ujjwala Yojana gives free LPG gas connections to women from poor families so they can cook without smoke from wood, coal or dung cakes. Under Ujjwala 2.0 the first refill and the stove are also free, and refills get a subsidy. Apply at the nearest LPG distributor or on the PMUY portal with Aadhaar, ration card and bank details.",
+   "bn": "প্রধানমন্ত্রী উজ্জ্বলা যোজনায় গরিব পরিবারের মহিলাদের বিনামূল্যে রান্নার গ্যাসের সংযোগ দেওয়া হয়, যাতে কাঠ, কয়লা বা ঘুঁটের ধোঁয়ায় রান্না করতে না হয়। উজ্জ্বলা ২.০-তে প্রথম সিলিন্ডার ভরানো ও চুলাও বিনামূল্যে পাওয়া যায়। আধার, রেশন কার্ড ও ব্যাঙ্কের তথ্য নিয়ে কাছের গ্যাস ডিস্ট্রিবিউটরের কাছে বা PMUY পোর্টালে আবেদন করুন।"
+  }
+ },
+ {
+  "id": "mgnrega",
+  "name": "Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGA)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Rural Development",
+  "category": "Employment & Skills",
+  "benefit": "Guaranteed paid manual work near the village for at least 100 days each year; wages paid to the bank account",
+  "eligibility": "Adult members of any rural household willing to do unskilled manual work",
+  "url": "https://nrega.nic.in",
+  "texts": {
+   "en": "The rural employment guarantee scheme gives every rural household the right to paid manual work near their village for a guaranteed number of days each year. Work like ponds, roads and farm bunds is provided on demand, and wages go directly into the bank account. Get a job card from your Gram Panchayat and apply for work there.",
+   "hi": "ग्रामीण रोज़गार गारंटी योजना (मनरेगा) में गाँव के हर परिवार को साल में तय दिनों तक गाँव के पास ही मज़दूरी का काम पाने का हक़ है। तालाब, सड़क, मेड़बंदी जैसे काम मिलते हैं और मज़दूरी सीधे बैंक खाते में आती है। ग्राम पंचायत से जॉब कार्ड बनवाएँ और वहीं काम की माँग करें।"
+  }
+ },
+ {
+  "id": "pmkvy",
+  "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Skill Development & Entrepreneurship",
+  "category": "Employment & Skills",
+  "benefit": "Free short-term skill training with government certification and placement support",
+  "eligibility": "Indian youth, school/college dropouts and unemployed persons as per course norms",
+  "url": "https://www.skillindiadigital.gov.in",
+  "texts": {
+   "en": "PMKVY offers free short-term skill training to young people in trades like electrician, plumbing, tailoring, beauty, IT and retail. After training you get a government-recognised certificate and help finding a job. Enrol at a nearby PMKVY training centre or on the Skill India Digital portal.",
+   "te": "ప్రధానమంత్రి కౌశల్ వికాస్ యోజన ద్వారా యువతకు ఎలక్ట్రీషియన్, ప్లంబింగ్, టైలరింగ్, బ్యూటీ, కంప్యూటర్ వంటి పనుల్లో ఉచితంగా నైపుణ్య శిక్షణ ఇస్తారు. శిక్షణ తర్వాత ప్రభుత్వ సర్టిఫికెట్ ఇచ్చి, ఉద్యోగం పొందడానికి సహాయం చేస్తారు. దగ్గరలోని PMKVY శిక్షణ కేంద్రంలో లేదా స్కిల్ ఇండియా డిజిటల్ పోర్టల్‌లో పేరు నమోదు చేసుకోండి."
+  }
+ },
+ {
+  "id": "day-nrlm",
+  "name": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM / Aajeevika)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Rural Development",
+  "category": "Employment & Skills",
+  "benefit": "Self-Help Group support: revolving fund, low-interest bank loans, livelihood training and market linkages",
+  "eligibility": "Women from poor rural households",
+  "url": "https://aajeevika.gov.in",
+  "texts": {
+   "en": "DAY-NRLM brings poor rural women together in Self-Help Groups so they can save, borrow and start livelihoods. Groups get revolving funds, low-interest bank loans and training for farming, livestock and small business, with the aim of making women Lakhpati Didis. Contact your block office or State Rural Livelihood Mission staff to join an SHG.",
+   "or": "ଜାତୀୟ ଗ୍ରାମୀଣ ଜୀବିକା ମିଶନ ଗାଁର ଗରିବ ମହିଳାମାନଙ୍କୁ ସ୍ୱୟଂ ସହାୟକ ଗୋଷ୍ଠୀରେ ଯୋଡ଼େ, ଯାହାଦ୍ୱାରା ସେମାନେ ସଞ୍ଚୟ କରି ରୋଜଗାର ଆରମ୍ଭ କରିପାରିବେ। ଗୋଷ୍ଠୀକୁ ପାଣ୍ଠି, କମ୍ ସୁଧରେ ବ୍ୟାଙ୍କ ଋଣ ଓ ଚାଷ, ପଶୁପାଳନ, ଛୋଟ ବ୍ୟବସାୟ ପାଇଁ ତାଲିମ ମିଳେ। ଗୋଷ୍ଠୀରେ ଯୋଗ ଦେବା ପାଇଁ ବ୍ଲକ୍ ଅଫିସରେ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+  }
+ },
+ {
+  "id": "pm-vishwakarma",
+  "name": "PM Vishwakarma",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Micro, Small & Medium Enterprises",
+  "category": "Business & Loans",
+  "benefit": "Certificate and ID, skill training with stipend, toolkit incentive of Rs 15,000, collateral-free concessional loans up to Rs 3 lakh, digital and marketing support",
+  "eligibility": "Artisans and craftspeople aged 18+ in 18 traditional trades (carpenter, blacksmith, potter, cobbler, tailor, barber, mason, etc.); one member per family",
+  "url": "https://pmvishwakarma.gov.in",
+  "texts": {
+   "en": "PM Vishwakarma supports traditional artisans like carpenters, blacksmiths, potters, cobblers, tailors, barbers and masons. They get an ID and certificate, paid skill training, up to Rs 15,000 for tools and collateral-free loans at low interest. Register on the PM Vishwakarma portal through your nearest CSC.",
+   "hi": "पीएम विश्वकर्मा योजना बढ़ई, लोहार, कुम्हार, मोची, दर्ज़ी, नाई, राजमिस्त्री जैसे पारंपरिक कारीगरों के लिए है। इसमें पहचान पत्र, भत्ते के साथ प्रशिक्षण, औज़ार खरीदने के लिए 15,000 रुपये तक की मदद और बिना गारंटी के सस्ता कर्ज़ मिलता है। नज़दीकी जन सेवा केंद्र से पीएम विश्वकर्मा पोर्टल पर पंजीकरण कराएँ।"
+  }
+ },
+ {
+  "id": "pm-svanidhi",
+  "name": "PM SVANidhi (Street Vendor's AtmaNirbhar Nidhi)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Housing & Urban Affairs",
+  "category": "Business & Loans",
+  "benefit": "Collateral-free working capital loans that increase on timely repayment, interest subsidy and cashback on digital payments",
+  "eligibility": "Street vendors with a vending certificate or recommendation from the urban local body",
+  "url": "https://pmsvanidhi.mohua.gov.in",
+  "texts": {
+   "en": "PM SVANidhi gives street vendors small working-capital loans without collateral so they can run or grow their business without moneylenders. Repaying on time gives interest subsidy and makes you eligible for a bigger next loan, and digital payments earn cashback. Apply on the PM SVANidhi portal, at a CSC or through your municipality.",
+   "ml": "വഴിയോര കച്ചവടക്കാർക്ക് ഈടില്ലാതെ ചെറിയ പ്രവർത്തന മൂലധന വായ്പ നൽകുന്ന പദ്ധതിയാണ് പിഎം സ്വനിധി. കൃത്യമായി തിരിച്ചടച്ചാൽ പലിശ സബ്സിഡിയും അടുത്ത തവണ വലിയ വായ്പയും ലഭിക്കും; ഡിജിറ്റൽ പണമിടപാടിന് ക്യാഷ്ബാക്കും ഉണ്ട്. പിഎം സ്വനിധി പോർട്ടൽ, അക്ഷയ കേന്ദ്രം അല്ലെങ്കിൽ നഗരസഭ വഴി അപേക്ഷിക്കാം."
+  }
+ },
+ {
+  "id": "stand-up-india",
+  "name": "Stand-Up India",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Finance (Department of Financial Services)",
+  "category": "Business & Loans",
+  "benefit": "Bank loans from Rs 10 lakh to Rs 1 crore for a new (greenfield) enterprise",
+  "eligibility": "SC/ST and/or women entrepreneurs aged 18+ starting a new enterprise in manufacturing, services, trading or agri-allied activities",
+  "url": "https://www.standupmitra.in",
+  "texts": {
+   "en": "Stand-Up India helps SC/ST and women entrepreneurs get bank loans between Rs 10 lakh and Rs 1 crore to start a new business. The loan can be for manufacturing, services, trading or agri-allied activities. Apply through the Stand-Up Mitra portal or any bank branch.",
+   "pa": "ਸਟੈਂਡ-ਅੱਪ ਇੰਡੀਆ ਯੋਜਨਾ ਅਨੁਸੂਚਿਤ ਜਾਤੀ, ਅਨੁਸੂਚਿਤ ਜਨਜਾਤੀ ਅਤੇ ਔਰਤਾਂ ਨੂੰ ਨਵਾਂ ਕਾਰੋਬਾਰ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਬੈਂਕ ਤੋਂ 10 ਲੱਖ ਤੋਂ 1 ਕਰੋੜ ਰੁਪਏ ਤੱਕ ਦਾ ਕਰਜ਼ਾ ਦਿਵਾਉਂਦੀ ਹੈ। ਇਹ ਕਰਜ਼ਾ ਫੈਕਟਰੀ, ਸੇਵਾ, ਵਪਾਰ ਜਾਂ ਖੇਤੀ ਨਾਲ ਜੁੜੇ ਕੰਮ ਲਈ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਸਟੈਂਡ-ਅੱਪ ਮਿੱਤਰ ਪੋਰਟਲ ਜਾਂ ਕਿਸੇ ਵੀ ਬੈਂਕ ਸ਼ਾਖਾ ਰਾਹੀਂ ਅਰਜ਼ੀ ਦਿਓ।"
+  }
+ },
+ {
+  "id": "mudra",
+  "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Finance (Department of Financial Services)",
+  "category": "Business & Loans",
+  "benefit": "Collateral-free business loans under Shishu (up to Rs 50,000), Kishore (up to Rs 5 lakh), Tarun (up to Rs 10 lakh) and Tarun Plus (up to Rs 20 lakh)",
+  "eligibility": "Non-farm micro and small businesses such as shopkeepers, vendors, artisans, small manufacturers and service providers, and allied agri activities",
+  "url": "https://www.mudra.org.in",
+  "texts": {
+   "en": "MUDRA loans help small shopkeepers, vendors, artisans and tiny businesses get loans without collateral to start or expand their work. Loans come in Shishu, Kishore, Tarun and Tarun Plus categories depending on need. Apply at any bank, regional rural bank, small finance bank or microfinance institution, or on the JanSamarth portal.",
+   "hi": "प्रधानमंत्री मुद्रा योजना छोटे दुकानदार, ठेले वाले, कारीगर और छोटे उद्योग चलाने वालों को बिना गारंटी के कारोबार के लिए कर्ज़ दिलाती है। शिशु, किशोर, तरुण और तरुण प्लस श्रेणियों में ज़रूरत के हिसाब से कर्ज़ मिलता है। किसी भी बैंक, ग्रामीण बैंक या माइक्रोफ़ाइनेंस संस्था में या जनसमर्थ पोर्टल पर आवेदन करें।"
+  }
+ },
+ {
+  "id": "pmegp",
+  "name": "Prime Minister's Employment Generation Programme (PMEGP)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Micro, Small & Medium Enterprises (KVIC)",
+  "category": "Business & Loans",
+  "benefit": "Margin money subsidy of 15-35% of project cost on bank loans for new micro-enterprises",
+  "eligibility": "Individuals aged 18+ (Class 8 pass for larger projects), SHGs, trusts and cooperatives; new units only",
+  "url": "https://www.kviconline.gov.in/pmegpeportal/",
+  "texts": {
+   "en": "PMEGP helps people start a new small manufacturing or service unit with a bank loan and a subsidy of 15 to 35 percent of the project cost. Rural applicants, women, SC/ST and other special categories get a higher subsidy. Apply online on the KVIC PMEGP e-portal.",
+   "kn": "ಪ್ರಧಾನಮಂತ್ರಿ ಉದ್ಯೋಗ ಸೃಜನ ಕಾರ್ಯಕ್ರಮ ಹೊಸ ಸಣ್ಣ ಉದ್ಯಮ ಅಥವಾ ಸೇವಾ ಘಟಕ ಆರಂಭಿಸಲು ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ಯೋಜನಾ ವೆಚ್ಚದ 15 ರಿಂದ 35 ಶೇಕಡಾ ಸಬ್ಸಿಡಿ ನೀಡುತ್ತದೆ. ಗ್ರಾಮೀಣ ಪ್ರದೇಶದವರು, ಮಹಿಳೆಯರು, ಪರಿಶಿಷ್ಟ ಜಾತಿ ಮತ್ತು ಪಂಗಡದವರಿಗೆ ಹೆಚ್ಚು ಸಬ್ಸಿಡಿ ಸಿಗುತ್ತದೆ. KVIC ಯ PMEGP ಆನ್‌ಲೈನ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
+  }
+ },
+ {
+  "id": "atal-pension-yojana",
+  "name": "Atal Pension Yojana (APY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Finance (PFRDA)",
+  "category": "Pension & Social Security",
+  "benefit": "Guaranteed monthly pension of Rs 1,000 to Rs 5,000 after age 60, depending on contribution",
+  "eligibility": "Indian citizens aged 18-40 with a savings account; income-tax payers are not eligible",
+  "url": "https://www.pfrda.org.in",
+  "texts": {
+   "en": "Atal Pension Yojana is for workers, mostly in the unorganised sector, who will not get a pension in old age. Join between 18 and 40 years, pay a small monthly amount, and get a guaranteed pension of Rs 1,000 to Rs 5,000 a month after 60. Fill the form at your bank or post office branch; the amount is auto-debited.",
+   "hi": "अटल पेंशन योजना असंगठित क्षेत्र में काम करने वालों के लिए है, जिन्हें बुढ़ापे में पेंशन नहीं मिलती। 18 से 40 साल की उम्र में जुड़कर हर महीने थोड़ी रकम जमा करने पर 60 साल के बाद 1,000 से 5,000 रुपये तक की पक्की मासिक पेंशन मिलती है। अपने बैंक या डाकघर की शाखा में फ़ॉर्म भरें; पैसा खाते से अपने-आप कटता है।"
+  }
+ },
+ {
+  "id": "pmjjby",
+  "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Finance (Department of Financial Services)",
+  "category": "Insurance",
+  "benefit": "Life insurance cover of Rs 2 lakh for Rs 436 per year",
+  "eligibility": "Bank or post office account holders aged 18-50",
+  "url": "https://jansuraksha.gov.in",
+  "texts": {
+   "en": "PMJJBY gives life insurance of Rs 2 lakh for a premium of only Rs 436 a year. If the insured person dies due to any cause, the family receives Rs 2 lakh. Account holders aged 18-50 can join at their bank or post office; the premium is auto-debited each year.",
+   "gu": "પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજનામાં વર્ષે ફક્ત 436 રૂપિયા પ્રીમિયમ ભરીને 2 લાખ રૂપિયાનું જીવન વીમા કવચ મળે છે. કોઈ પણ કારણે સભ્યનું મૃત્યુ થાય તો પરિવારને 2 લાખ રૂપિયા મળે છે. 18 થી 50 વર્ષની ઉંમરના બેંક કે પોસ્ટ ઓફિસ ખાતાધારકો પોતાની શાખામાં જોડાઈ શકે છે; પ્રીમિયમ ખાતામાંથી આપમેળે કપાય છે."
+  }
+ },
+ {
+  "id": "pmsby",
+  "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Finance (Department of Financial Services)",
+  "category": "Insurance",
+  "benefit": "Accident cover: Rs 2 lakh for death or total disability, Rs 1 lakh for partial disability, for Rs 20 per year",
+  "eligibility": "Bank or post office account holders aged 18-70",
+  "url": "https://jansuraksha.gov.in",
+  "texts": {
+   "en": "PMSBY is an accident insurance scheme costing just Rs 20 a year. It pays Rs 2 lakh for accidental death or total disability and Rs 1 lakh for partial disability. Account holders aged 18-70 can enrol at their bank or post office.",
+   "te": "ప్రధానమంత్రి సురక్ష బీమా యోజనలో సంవత్సరానికి కేవలం 20 రూపాయల ప్రీమియంతో ప్రమాద బీమా లభిస్తుంది. ప్రమాదంలో మరణం లేదా పూర్తి వైకల్యం కలిగితే 2 లక్షల రూపాయలు, పాక్షిక వైకల్యానికి 1 లక్ష రూపాయలు అందుతాయి. 18 నుండి 70 ఏళ్ల వయస్సు గల బ్యాంక్ లేదా పోస్టాఫీస్ ఖాతాదారులు తమ బ్రాంచ్‌లో చేరవచ్చు."
+  }
+ },
+ {
+  "id": "pm-sym",
+  "name": "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Labour & Employment",
+  "category": "Pension & Social Security",
+  "benefit": "Pension of Rs 3,000 per month after 60; government matches the worker's contribution",
+  "eligibility": "Unorganised workers aged 18-40 with monthly income up to Rs 15,000, not in EPFO/ESIC/NPS and not income-tax payers",
+  "url": "https://maandhan.in",
+  "texts": {
+   "en": "PM-SYM is a pension scheme for unorganised workers like rickshaw pullers, domestic workers, labourers and street vendors. Join between 18 and 40, pay a small monthly amount which the government matches, and get Rs 3,000 a month pension after 60. Register at the nearest CSC with Aadhaar and a bank account.",
+   "hi": "प्रधानमंत्री श्रम योगी मान-धन योजना रिक्शा चालक, घरेलू कामगार, मज़दूर, रेहड़ी वाले जैसे असंगठित कामगारों के लिए पेंशन योजना है। 18 से 40 साल की उम्र में जुड़कर हर महीने छोटी रकम जमा करें, उतनी ही रकम सरकार भी जमा करती है, और 60 साल के बाद हर महीने 3,000 रुपये पेंशन मिलती है। आधार और बैंक खाते के साथ नज़दीकी जन सेवा केंद्र पर पंजीकरण कराएँ।"
+  }
+ },
+ {
+  "id": "nsap-old-age-pension",
+  "name": "Indira Gandhi National Old Age Pension Scheme (NSAP)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Rural Development",
+  "category": "Senior Citizens",
+  "benefit": "Monthly old age pension; states add their own top-up so the amount varies by state",
+  "eligibility": "Persons aged 60+ from BPL households",
+  "url": "https://nsap.nic.in",
+  "texts": {
+   "en": "The national old age pension gives a monthly pension to elderly people aged 60 and above from poor (BPL) families. The central share is topped up by state governments, so the amount differs by state. Apply at the Gram Panchayat, block office or municipality.",
+   "hi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन योजना गरीब (बीपीएल) परिवारों के 60 साल या उससे अधिक उम्र के बुज़ुर्गों को हर महीने पेंशन देती है। केंद्र सरकार के हिस्से के साथ राज्य सरकारें भी अपनी ओर से रकम जोड़ती हैं, इसलिए राशि राज्य के अनुसार अलग होती है। ग्राम पंचायत, ब्लॉक कार्यालय या नगर पालिका में आवेदन करें।"
+  }
+ },
+ {
+  "id": "nsap-widow-pension",
+  "name": "Indira Gandhi National Widow Pension Scheme (NSAP)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Rural Development",
+  "category": "Pension & Social Security",
+  "benefit": "Monthly pension for widows; states add their own top-up",
+  "eligibility": "Widows aged 40-79 from BPL households",
+  "url": "https://nsap.nic.in",
+  "texts": {
+   "en": "The national widow pension gives a monthly pension to widows from poor (BPL) families. State governments add to the central share, so the amount varies by state. Apply at the Gram Panchayat, block office or municipality.",
+   "bn": "ইন্দিরা গান্ধী জাতীয় বিধবা ভাতা প্রকল্পে দারিদ্র্যসীমার নিচে থাকা পরিবারের বিধবা মহিলারা প্রতি মাসে পেনশন পান। কেন্দ্রের সঙ্গে রাজ্য সরকারও টাকা যোগ করে, তাই রাজ্যভেদে টাকার পরিমাণ আলাদা। গ্রাম পঞ্চায়েত, ব্লক অফিস বা পৌরসভায় আবেদন করুন।"
+  }
+ },
+ {
+  "id": "nsap-disability-pension",
+  "name": "Indira Gandhi National Disability Pension Scheme (NSAP)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Rural Development",
+  "category": "Disability",
+  "benefit": "Monthly pension for persons with severe disability; states add their own top-up",
+  "eligibility": "Persons aged 18-79 with severe or multiple disabilities (80% or more) from BPL households",
+  "url": "https://nsap.nic.in",
+  "texts": {
+   "en": "The national disability pension gives a monthly pension to persons with severe disabilities from poor (BPL) families. States add to the central amount. Apply at the Gram Panchayat, municipality or social welfare office with a disability certificate.",
+   "ml": "ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ള കുടുംബങ്ങളിലെ ഗുരുതരമായ ഭിന്നശേഷിയുള്ളവർക്ക് മാസം തോറും പെൻഷൻ നൽകുന്ന പദ്ധതിയാണിത്. കേന്ദ്ര വിഹിതത്തോടൊപ്പം സംസ്ഥാനവും തുക കൂട്ടിച്ചേർക്കുന്നു. ഭിന്നശേഷി സർട്ടിഫിക്കറ്റുമായി ഗ്രാമപഞ്ചായത്ത്, നഗരസഭ അല്ലെങ്കിൽ സാമൂഹ്യനീതി ഓഫീസ് വഴി അപേക്ഷിക്കാം."
+  }
+ },
+ {
+  "id": "national-family-benefit-scheme",
+  "name": "National Family Benefit Scheme (NSAP)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Rural Development",
+  "category": "Pension & Social Security",
+  "benefit": "One-time assistance of Rs 20,000 to the family on the death of the main earning member",
+  "eligibility": "BPL households whose primary breadwinner aged 18-59 has died",
+  "url": "https://nsap.nic.in",
+  "texts": {
+   "en": "The National Family Benefit Scheme gives a one-time Rs 20,000 to a poor family when its main earning member, aged 18-59, dies. It helps the family cope with the sudden loss of income. Apply at the tehsil, block office, Gram Panchayat or municipality with the death certificate.",
+   "mr": "राष्ट्रीय कुटुंब लाभ योजनेत गरीब कुटुंबातील कमावत्या व्यक्तीचा (वय १८ ते ५९) मृत्यू झाल्यास कुटुंबाला एकदाच २०,००० रुपयांची मदत मिळते. अचानक आलेल्या संकटात कुटुंबाला आधार देणे हा याचा उद्देश आहे. तहसील कार्यालय, ग्रामपंचायत किंवा नगरपालिकेत मृत्यू प्रमाणपत्रासह अर्ज करा."
+  }
+ },
+ {
+  "id": "jan-dhan",
+  "name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Finance (Department of Financial Services)",
+  "category": "Financial Inclusion",
+  "benefit": "Zero-balance bank account with RuPay card, accident insurance on the card and overdraft facility up to Rs 10,000",
+  "eligibility": "Any Indian resident without a basic bank account",
+  "url": "https://pmjdy.gov.in",
+  "texts": {
+   "en": "Jan Dhan lets anyone open a bank account with zero minimum balance. You get a RuPay debit card with accident insurance and an overdraft facility, and government benefits can come straight into this account. Open one at any bank branch or Bank Mitra with Aadhaar.",
+   "hi": "प्रधानमंत्री जन धन योजना में कोई भी व्यक्ति बिना न्यूनतम राशि के बैंक खाता खोल सकता है। खाते के साथ रुपे डेबिट कार्ड, उस पर दुर्घटना बीमा और ज़रूरत पड़ने पर ओवरड्राफ्ट की सुविधा मिलती है; सरकारी योजनाओं का पैसा भी इसी खाते में सीधे आता है। आधार लेकर किसी भी बैंक शाखा या बैंक मित्र के पास खाता खुलवाएँ।"
+  }
+ },
+ {
+  "id": "sukanya-samriddhi",
+  "name": "Sukanya Samriddhi Yojana (SSY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Finance",
+  "category": "Financial Inclusion",
+  "benefit": "High-interest, tax-free savings account for a girl child; partial withdrawal for education after 18, matures after 21 years",
+  "eligibility": "Girl child below 10 years; account opened by parent or guardian",
+  "url": "https://www.indiapost.gov.in",
+  "texts": {
+   "en": "Sukanya Samriddhi is a savings account for a daughter's education and marriage. Parents can open it in the name of a girl below 10 years; it earns high interest with tax benefits. Open it at a post office or authorised bank.",
+   "ta": "செல்வமகள் சேமிப்புத் திட்டம் (சுகன்யா சம்ருத்தி) பெண் குழந்தையின் படிப்பு மற்றும் திருமணச் செலவுக்காகச் சேமிக்க உதவும் திட்டம். 10 வயதுக்குட்பட்ட பெண் குழந்தையின் பெயரில் பெற்றோர் கணக்கு தொடங்கலாம்; அதிக வட்டியும் வரிச் சலுகையும் கிடைக்கும். அருகிலுள்ள அஞ்சலகம் அல்லது வங்கியில் கணக்கு தொடங்கலாம்."
+  }
+ },
+ {
+  "id": "national-scholarship-portal",
+  "name": "National Scholarship Portal (NSP) Scholarships",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Multiple ministries (via National Scholarship Portal)",
+  "category": "Students & Scholarships",
+  "benefit": "Single portal to apply for central and state scholarships for minority, SC/ST, OBC, disabled and merit students",
+  "eligibility": "Students meeting the criteria of each scholarship (category, marks, family income)",
+  "url": "https://scholarships.gov.in",
+  "texts": {
+   "en": "The National Scholarship Portal brings many central and state scholarships into one place, including for minority, SC/ST, OBC and disabled students. Money for fees and study costs goes directly into the student's bank account. Register once on scholarships.gov.in and apply for the scholarships you qualify for.",
+   "hi": "राष्ट्रीय छात्रवृत्ति पोर्टल पर केंद्र और कई राज्य सरकारों की छात्रवृत्तियाँ एक ही जगह मिलती हैं, जैसे अल्पसंख्यक, अनुसूचित जाति/जनजाति, पिछड़ा वर्ग और दिव्यांग विद्यार्थियों के लिए। पढ़ाई का खर्च उठाने के लिए पैसा सीधे छात्र के बैंक खाते में आता है। scholarships.gov.in पर एक बार पंजीकरण करें और अपनी योग्यता के अनुसार छात्रवृत्ति के लिए आवेदन करें।"
+  }
+ },
+ {
+  "id": "pm-poshan",
+  "name": "PM POSHAN (Mid-Day Meal Scheme)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Education",
+  "category": "Education",
+  "benefit": "Free hot cooked meal on school days",
+  "eligibility": "Children in Bal Vatika and Classes 1-8 in government and government-aided schools",
+  "url": "https://pmposhan.education.gov.in",
+  "texts": {
+   "en": "PM POSHAN gives a free hot cooked meal every school day to children in government and government-aided schools. It fights hunger, improves nutrition and encourages children to come to school regularly. No application is needed; just enrol your child in a government school.",
+   "kn": "ಪಿಎಂ ಪೋಷಣ್ (ಮಧ್ಯಾಹ್ನ ಬಿಸಿಯೂಟ) ಯೋಜನೆಯಲ್ಲಿ ಸರ್ಕಾರಿ ಮತ್ತು ಅನುದಾನಿತ ಶಾಲೆಗಳ ಮಕ್ಕಳಿಗೆ ಪ್ರತಿದಿನ ಉಚಿತವಾಗಿ ಬಿಸಿ ಊಟ ನೀಡಲಾಗುತ್ತದೆ. ಇದರಿಂದ ಮಕ್ಕಳು ಹಸಿವಿಲ್ಲದೆ ಕಲಿಯುತ್ತಾರೆ, ಪೌಷ್ಟಿಕಾಂಶ ಸಿಗುತ್ತದೆ ಮತ್ತು ಶಾಲೆಗೆ ನಿಯಮಿತವಾಗಿ ಬರುತ್ತಾರೆ. ಮಗುವನ್ನು ಸರ್ಕಾರಿ ಶಾಲೆಗೆ ದಾಖಲಿಸಿದರೆ ಸಾಕು, ಬೇರೆ ಅರ್ಜಿ ಬೇಕಿಲ್ಲ."
+  }
+ },
+ {
+  "id": "pm-usp",
+  "name": "Central Sector Scheme of Scholarship for College and University Students (PM-USP)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Education",
+  "category": "Students & Scholarships",
+  "benefit": "Annual scholarship for college and university studies",
+  "eligibility": "Students above the 80th percentile in Class 12 board results in regular degree courses, with family income up to Rs 4.5 lakh per year",
+  "url": "https://scholarships.gov.in",
+  "texts": {
+   "en": "This scholarship supports bright students from low-income families who scored well in Class 12 and are pursuing regular college or university courses. The scholarship is paid every year directly to the bank account. Apply on the National Scholarship Portal.",
+   "pa": "ਕੇਂਦਰੀ ਖੇਤਰ ਵਜ਼ੀਫ਼ਾ ਯੋਜਨਾ ਉਹਨਾਂ ਹੁਸ਼ਿਆਰ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਹੈ ਜਿਨ੍ਹਾਂ ਨੇ 12ਵੀਂ ਵਿੱਚ ਚੰਗੇ ਅੰਕ ਲਏ ਹਨ ਪਰ ਘਰ ਦੀ ਆਮਦਨ ਘੱਟ ਹੈ। ਕਾਲਜ ਜਾਂ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਪੜ੍ਹਾਈ ਦੌਰਾਨ ਹਰ ਸਾਲ ਵਜ਼ੀਫ਼ਾ ਸਿੱਧਾ ਬੈਂਕ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਰਾਸ਼ਟਰੀ ਵਜ਼ੀਫ਼ਾ ਪੋਰਟਲ 'ਤੇ ਅਰਜ਼ੀ ਦਿਓ।"
+  }
+ },
+ {
+  "id": "post-matric-scholarship-sc",
+  "name": "Post-Matric Scholarship for Scheduled Caste Students",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Social Justice & Empowerment",
+  "category": "Students & Scholarships",
+  "benefit": "Fees and maintenance allowance for studies from Class 11 to post-graduation and professional courses",
+  "eligibility": "SC students in Class 11 and above with family income up to Rs 2.5 lakh per year",
+  "url": "https://scholarships.gov.in",
+  "texts": {
+   "en": "The Post-Matric Scholarship helps SC students continue studying from Class 11 up to graduation, post-graduation and professional courses. It covers fees and study costs, paid directly to the bank account, so that lack of money does not stop education. Apply on your state scholarship portal or the National Scholarship Portal.",
+   "hi": "अनुसूचित जाति के विद्यार्थियों के लिए पोस्ट-मैट्रिक छात्रवृत्ति कक्षा 11 से लेकर ग्रेजुएशन, पोस्ट-ग्रेजुएशन और प्रोफेशनल कोर्स तक की पढ़ाई में मदद करती है। इसमें फ़ीस और पढ़ाई के खर्च के लिए पैसा सीधे बैंक खाते में आता है, ताकि पैसे की कमी से पढ़ाई न छूटे। अपने राज्य के छात्रवृत्ति पोर्टल या राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन करें।"
+  }
+ },
+ {
+  "id": "pmgkay",
+  "name": "Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY) / NFSA Ration",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
+  "category": "Food & Utilities",
+  "benefit": "Free foodgrains every month: 5 kg per person for priority households, 35 kg per family for Antyodaya families",
+  "eligibility": "Households with NFSA ration cards (Antyodaya Anna Yojana and Priority Household)",
+  "url": "https://nfsa.gov.in",
+  "texts": {
+   "en": "Under PMGKAY, poor families with NFSA ration cards get free wheat or rice every month. Priority households get 5 kg per person and Antyodaya families get 35 kg per family. Collect it from your fair price (ration) shop; if you have no ration card, apply at the food and supplies office.",
+   "hi": "प्रधानमंत्री गरीब कल्याण अन्न योजना में राशन कार्ड वाले गरीब परिवारों को हर महीने मुफ्त अनाज (गेहूँ/चावल) मिलता है। प्राथमिकता वाले परिवारों में हर सदस्य को 5 किलो और अंत्योदय कार्ड वाले परिवार को 35 किलो अनाज मिलता है। अपने राशन कार्ड के साथ नज़दीकी सरकारी राशन दुकान से अनाज लें; राशन कार्ड न हो तो खाद्य आपूर्ति कार्यालय में आवेदन करें।"
+  }
+ },
+ {
+  "id": "one-nation-one-ration-card",
+  "name": "One Nation One Ration Card (ONORC)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
+  "category": "Food & Utilities",
+  "benefit": "Collect your ration from any fair price shop in India using your existing ration card",
+  "eligibility": "All NFSA ration card holders, especially migrant workers and their families",
+  "url": "https://nfsa.gov.in",
+  "texts": {
+   "en": "One Nation One Ration Card lets you collect your ration from any fair price shop anywhere in India with your existing card. It is very useful for migrant workers who move to other states or cities for work. Just give your Aadhaar fingerprint at any ration shop; no new card is needed.",
+   "or": "ଏକ ଦେଶ ଏକ ରାସନ କାର୍ଡ ଯୋଜନାରେ ଆପଣ ଭାରତର ଯେକୌଣସି ସ୍ଥାନରୁ ନିଜ ପୁରୁଣା ରାସନ କାର୍ଡରେ ରାସନ ନେଇପାରିବେ। କାମ ପାଇଁ ଅନ୍ୟ ରାଜ୍ୟ ବା ସହରକୁ ଯାଇଥିବା ଶ୍ରମିକ ଓ ତାଙ୍କ ପରିବାର ପାଇଁ ଏହା ବହୁତ ଉପକାରୀ। ଯେକୌଣସି ରାସନ ଦୋକାନରେ ଆଧାର ଦ୍ୱାରା ଆଙ୍ଗୁଠି ଛାପ ଦେଇ ରାସନ ନିଅନ୍ତୁ; ନୂଆ କାର୍ଡ ଦରକାର ନାହିଁ।"
+  }
+ },
+ {
+  "id": "adip",
+  "name": "ADIP Scheme (Assistance to Disabled Persons for Purchase/Fitting of Aids and Appliances)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Social Justice & Empowerment (DEPwD)",
+  "category": "Disability",
+  "benefit": "Free or subsidised aids such as tricycles, wheelchairs, hearing aids, crutches, artificial limbs and smart canes",
+  "eligibility": "Persons with 40% or more disability with a certificate and family income within the scheme limit",
+  "url": "https://depwd.gov.in",
+  "texts": {
+   "en": "The ADIP scheme gives persons with disabilities free or low-cost aids like tricycles, wheelchairs, hearing aids, crutches and artificial limbs. These help them move, study and work independently. Apply with your disability certificate at the District Disability Rehabilitation Centre, ALIMCO camps or the district social welfare office.",
+   "hi": "एडिप योजना में दिव्यांग लोगों को ट्राइसाइकिल, व्हीलचेयर, कान की मशीन, बैसाखी, कृत्रिम हाथ-पैर जैसे सहायक उपकरण मुफ्त या कम कीमत पर दिए जाते हैं। इससे वे चल-फिर सकें, पढ़ सकें और काम कर सकें। ज़िला दिव्यांग पुनर्वास केंद्र, ALIMCO के शिविर या ज़िला समाज कल्याण कार्यालय में दिव्यांग प्रमाणपत्र के साथ आवेदन करें।"
+  }
+ },
+ {
+  "id": "udid-card",
+  "name": "Unique Disability ID (UDID / Swavlamban Card)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Social Justice & Empowerment (DEPwD)",
+  "category": "Disability",
+  "benefit": "Single nationwide disability ID card and certificate to access pensions, aids, scholarships and concessions",
+  "eligibility": "Persons with disabilities",
+  "url": "https://www.swavlambancard.gov.in",
+  "texts": {
+   "en": "The UDID card is a single disability ID and certificate valid across India. It makes it easier to get disability pensions, aids, scholarships, reservations and travel concessions. Apply online at swavlambancard.gov.in and attend the medical assessment at the district hospital.",
+   "te": "విశిష్ట వైకల్య గుర్తింపు కార్డు (UDID) దివ్యాంగులకు దేశమంతటా చెల్లే ఒకే గుర్తింపు కార్డు మరియు వైకల్య ధృవపత్రం. పింఛన్లు, ఉపకరణాలు, స్కాలర్‌షిప్‌లు, రాయితీలు వంటి ప్రభుత్వ పథకాలు పొందడానికి ఇది ఉపయోగపడుతుంది. swavlambancard.gov.in లో ఆన్‌లైన్‌లో దరఖాస్తు చేసి, జిల్లా ఆసుపత్రిలో వైద్య పరీక్ష చేయించుకోండి."
+  }
+ },
+ {
+  "id": "beti-bachao-beti-padhao",
+  "name": "Beti Bachao Beti Padhao",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Women & Child Development",
+  "category": "Women & Child",
+  "benefit": "Awareness and community action for the survival, protection and education of girls (campaign, not a direct cash scheme)",
+  "eligibility": "Families, girls and communities across India",
+  "url": "https://wcd.gov.in",
+  "texts": {
+   "en": "Beti Bachao Beti Padhao is a national campaign to save the girl child, stop sex-selective abortion and make sure girls go to school. It works through awareness drives in villages, schools and families and promotes savings like Sukanya Samriddhi for daughters. Contact the anganwadi, school or district Women and Child Development office.",
+   "hi": "बेटी बचाओ बेटी पढ़ाओ अभियान का उद्देश्य बेटियों को जन्म से बचाना, उनका अच्छे से पालन-पोषण करना और उन्हें पढ़ाई का पूरा मौका देना है। इसके तहत गाँव-गाँव जागरूकता, लड़कियों को स्कूल भेजने और भ्रूण-हत्या रोकने पर काम होता है। जानकारी के लिए आंगनवाड़ी, स्कूल या ज़िला महिला एवं बाल विकास कार्यालय से संपर्क करें।"
+  }
+ },
+ {
+  "id": "one-stop-centre",
+  "name": "One Stop Centre (Sakhi) and Women Helpline 181",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Women & Child Development",
+  "category": "Women & Child",
+  "benefit": "Free medical aid, police help, legal aid, counselling and temporary shelter for women facing violence",
+  "eligibility": "Any woman or girl affected by violence, at home or outside",
+  "url": "https://wcd.gov.in",
+  "texts": {
+   "en": "One Stop Centres (Sakhi) help women facing domestic violence, sexual assault or harassment under one roof. They provide free medical help, police assistance, legal aid, counselling and short-stay shelter. Call Women Helpline 181 or walk into the Sakhi centre in your district.",
+   "ml": "അതിക്രമം നേരിടുന്ന സ്ത്രീകൾക്ക് ഒരേ കുടക്കീഴിൽ സഹായം നൽകുന്ന കേന്ദ്രമാണ് വൺ സ്റ്റോപ്പ് സെന്റർ (സഖി). വൈദ്യസഹായം, പോലീസ് സഹായം, നിയമസഹായം, കൗൺസലിംഗ്, താൽക്കാലിക താമസം എന്നിവ സൗജന്യമായി ലഭിക്കും. 181 വനിതാ ഹെൽപ്‌ലൈനിൽ വിളിക്കുകയോ ജില്ലയിലെ സഖി കേന്ദ്രത്തിൽ നേരിട്ട് എത്തുകയോ ചെയ്യാം."
+  }
+ },
+ {
+  "id": "mission-shakti",
+  "name": "Mission Shakti",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Women & Child Development",
+  "category": "Women & Child",
+  "benefit": "Umbrella programme for women's safety and empowerment: One Stop Centres, helpline 181, maternity benefit, shelters, working women hostels and creches",
+  "eligibility": "Women and girls, as per each component",
+  "url": "https://missionshakti.wcd.gov.in",
+  "texts": {
+   "en": "Mission Shakti is the central umbrella programme for the safety and empowerment of women. Its Sambal part covers One Stop Centres, Women Helpline 181 and Beti Bachao Beti Padhao, and its Samarthya part covers maternity benefit, Shakti Sadan shelters, working women hostels and Palna creches. Contact your district Women and Child Development office or call 181.",
+   "gu": "મિશન શક્તિ મહિલાઓની સુરક્ષા અને સશક્તિકરણ માટેનો કેન્દ્ર સરકારનો મોટો કાર્યક્રમ છે. તેમાં વન સ્ટોપ સેન્ટર, 181 મહિલા હેલ્પલાઇન, બેટી બચાવો બેટી પઢાવો, માતૃત્વ સહાય, મહિલા આશ્રય ગૃહ, કામ કરતી મહિલાઓ માટે હોસ્ટેલ અને બાળકો માટે ઘોડિયાઘર જેવી સેવાઓ આવે છે. મદદ માટે 181 પર ફોન કરો અથવા જિલ્લા મહિલા અને બાળ વિકાસ કચેરીનો સંપર્ક કરો."
+  }
+ },
+ {
+  "id": "senior-citizen-savings-scheme",
+  "name": "Senior Citizens' Savings Scheme (SCSS)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Finance",
+  "category": "Senior Citizens",
+  "benefit": "Safe government-backed deposit (up to Rs 30 lakh) paying interest every quarter for 5 years, extendable; tax deduction under Section 80C",
+  "eligibility": "Individuals aged 60+; certain retired persons aged 55-60 and defence retirees aged 50+",
+  "url": "https://www.indiapost.gov.in",
+  "texts": {
+   "en": "The Senior Citizens' Savings Scheme is a safe government savings scheme for people aged 60 and above. You deposit a lump sum and receive interest every three months, giving a regular income in old age. Open an account at a post office or authorised bank.",
+   "hi": "वरिष्ठ नागरिक बचत योजना 60 साल से अधिक उम्र के लोगों के लिए सुरक्षित सरकारी बचत योजना है। एकमुश्त पैसा जमा करने पर हर तीन महीने में ब्याज मिलता है, जिससे बुढ़ापे में नियमित आमदनी होती है। डाकघर या किसी भी अधिकृत बैंक में खाता खोलें।"
+  }
+ },
+ {
+  "id": "rashtriya-vayoshri-yojana",
+  "name": "Rashtriya Vayoshri Yojana",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Social Justice & Empowerment",
+  "category": "Senior Citizens",
+  "benefit": "Free assistive devices such as walking sticks, hearing aids, spectacles, wheelchairs and dentures, given at camps",
+  "eligibility": "Senior citizens (60+) from BPL families or within the scheme income limit, with age-related disabilities",
+  "url": "https://socialjustice.gov.in",
+  "texts": {
+   "en": "Rashtriya Vayoshri Yojana gives free aids to poor senior citizens who have trouble hearing, seeing or walking due to old age, such as walking sticks, hearing aids, spectacles, wheelchairs and dentures. Devices are distributed at district camps. Register at the camp or district social welfare office with ID and income proof.",
+   "mr": "राष्ट्रीय वयोश्री योजनेत वयामुळे ऐकू कमी येणे, नीट न दिसणे, चालताना त्रास होणे अशा अडचणी असलेल्या गरीब ज्येष्ठ नागरिकांना मोफत साधने दिली जातात, जसे काठी, श्रवणयंत्र, चष्मा, व्हीलचेअर, कवळी. ही साधने जिल्ह्यात होणाऱ्या शिबिरांमध्ये दिली जातात. जिल्हा समाजकल्याण कार्यालयात किंवा शिबिरात ओळखपत्र व उत्पन्नाच्या पुराव्यासह नोंदणी करा."
+  }
+ },
+ {
+  "id": "ayushman-vay-vandana",
+  "name": "Ayushman Vay Vandana Card (AB PM-JAY for 70+)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Health & Family Welfare (National Health Authority)",
+  "category": "Senior Citizens",
+  "benefit": "Free hospital treatment up to Rs 5 lakh per year on a family basis for senior citizens aged 70+, regardless of income",
+  "eligibility": "All senior citizens aged 70 years and above",
+  "url": "https://pmjay.gov.in",
+  "texts": {
+   "en": "The Ayushman Vay Vandana Card gives every senior citizen aged 70 or above free hospital treatment under Ayushman Bharat, whatever their income. Cover is up to Rs 5 lakh a year on a family basis, and is extra for families already under PM-JAY. Get the card with Aadhaar on the Ayushman app, beneficiary.nha.gov.in, a CSC or an empanelled hospital.",
+   "hi": "आयुष्मान वय वंदना कार्ड 70 साल और उससे अधिक उम्र के हर बुज़ुर्ग के लिए है, चाहे उनकी आमदनी कितनी भी हो। इससे परिवार के आधार पर हर साल 5 लाख रुपये तक का मुफ्त अस्पताल इलाज मिलता है। आयुष्मान ऐप, नज़दीकी अस्पताल या जन सेवा केंद्र पर आधार से कार्ड बनवाएँ।"
+  }
+ },
+ {
+  "id": "pm-surya-ghar",
+  "name": "PM Surya Ghar Muft Bijli Yojana",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of New and Renewable Energy",
+  "category": "Food & Utilities",
+  "benefit": "Subsidy of up to Rs 78,000 for rooftop solar, aiming at up to 300 units of free electricity per month",
+  "eligibility": "Households owning a house with a suitable roof and a valid electricity connection",
+  "url": "https://pmsuryaghar.gov.in",
+  "texts": {
+   "en": "PM Surya Ghar helps families install solar panels on their roof with a subsidy of up to Rs 78,000. This can give up to 300 units of free electricity a month and cut the electricity bill sharply. Apply on pmsuryaghar.gov.in, choose a registered vendor, and the subsidy comes to your bank account after installation and inspection.",
+   "hi": "पीएम सूर्य घर मुफ्त बिजली योजना में घर की छत पर सोलर पैनल लगाने के लिए सरकार 78,000 रुपये तक की सब्सिडी देती है। इससे हर महीने 300 यूनिट तक मुफ्त बिजली मिल सकती है और बिजली का बिल बहुत कम हो जाता है। pmsuryaghar.gov.in पर आवेदन करें, वेंडर चुनें; पैनल लगने और जाँच के बाद सब्सिडी सीधे बैंक खाते में आती है।"
+  }
+ },
+ {
+  "id": "swachh-bharat-toilet",
+  "name": "Swachh Bharat Mission (Grameen) - Household Toilet",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Jal Shakti",
+  "category": "Food & Utilities",
+  "benefit": "Incentive of Rs 12,000 to build an individual household toilet",
+  "eligibility": "Rural households without a toilet, especially BPL, SC/ST, small/marginal farmers, landless labourers, persons with disability and women-headed households",
+  "url": "https://swachhbharatmission.ddws.gov.in",
+  "texts": {
+   "en": "Swachh Bharat Mission (Grameen) gives rural families without a toilet Rs 12,000 to build one at home. This ends open defecation, reduces disease and makes women safer. Apply at your Gram Panchayat or block office.",
+   "bn": "স্বচ্ছ ভারত মিশন (গ্রামীণ) প্রকল্পে যে গ্রামের পরিবারে শৌচাগার নেই, তারা বাড়িতে শৌচাগার বানানোর জন্য ১২,০০০ টাকা উৎসাহ ভাতা পান। এতে খোলা জায়গায় শৌচ করতে হয় না, রোগ কমে এবং মেয়েদের নিরাপত্তা বাড়ে। গ্রাম পঞ্চায়েত বা ব্লক অফিসে আবেদন করুন।"
+  }
+ },
+ {
+  "id": "pm-matsya-sampada",
+  "name": "Pradhan Mantri Matsya Sampada Yojana (PMMSY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Fisheries, Animal Husbandry & Dairying (Department of Fisheries)",
+  "category": "Agriculture",
+  "benefit": "Subsidy for fish ponds, boats, nets, cold chain and fish transport: 40% for general and 60% for women/SC/ST beneficiaries",
+  "eligibility": "Fishers, fish farmers, fish workers, SHGs, cooperatives and FPOs",
+  "url": "https://pmmsy.dof.gov.in",
+  "texts": {
+   "en": "PMMSY supports fishermen and fish farmers with subsidies for fish ponds, boats, nets, ice plants, cold storage and fish vending vehicles. Women and SC/ST beneficiaries get a higher subsidy. Apply through your district fisheries office.",
+   "ml": "മത്സ്യത്തൊഴിലാളികൾക്കും മത്സ്യകർഷകർക്കും വേണ്ടിയുള്ള കേന്ദ്ര പദ്ധതിയാണ് പ്രധാനമന്ത്രി മത്സ്യ സമ്പദ യോജന. മത്സ്യക്കുളം, ബോട്ട്, വല, ഐസ് പ്ലാന്റ്, മത്സ്യവിൽപ്പനയ്ക്കുള്ള വാഹനം തുടങ്ങിയവയ്ക്ക് സബ്സിഡി ലഭിക്കും; സ്ത്രീകൾക്കും പട്ടികജാതി, പട്ടികവർഗക്കാർക്കും കൂടുതൽ സഹായം ഉണ്ട്. ജില്ലാ ഫിഷറീസ് ഓഫീസിൽ അപേക്ഷ നൽകാം."
+  }
+ },
+ {
+  "id": "e-shram",
+  "name": "e-Shram (National Database of Unorganised Workers)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Labour & Employment",
+  "category": "Employment & Skills",
+  "benefit": "e-Shram card with Universal Account Number to access social security and welfare schemes",
+  "eligibility": "Unorganised workers aged 16-59 not in EPFO/ESIC and not income-tax payers",
+  "url": "https://eshram.gov.in",
+  "texts": {
+   "en": "e-Shram registers unorganised workers like labourers, domestic workers, street vendors, farm workers and gig workers and gives them an e-Shram card. The card makes it easier to access government social security and welfare schemes. Self-register on eshram.gov.in with Aadhaar and mobile number, or visit a CSC.",
+   "hi": "ई-श्रम पोर्टल पर असंगठित क्षेत्र के कामगार, जैसे मज़दूर, घरेलू कामगार, रेहड़ी-पटरी वाले, खेतिहर मज़दूर और गिग वर्कर, अपना पंजीकरण कराकर ई-श्रम कार्ड पा सकते हैं। इस कार्ड से सरकारी सामाजिक सुरक्षा और कल्याण योजनाओं का लाभ लेना आसान होता है। eshram.gov.in पर आधार और मोबाइल नंबर से खुद पंजीकरण करें या नज़दीकी जन सेवा केंद्र जाएँ।"
+  }
+ },
+ {
+  "id": "bocw-welfare",
+  "name": "Building and Other Construction Workers (BOCW) Welfare Schemes",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Labour & Employment (implemented by State BOCW Welfare Boards)",
+  "category": "Pension & Social Security",
+  "benefit": "State board benefits such as children's education help, maternity and marriage assistance, medical aid, accident compensation, pension and tool support",
+  "eligibility": "Construction workers aged 18-60 who worked at least 90 days in construction in the past 12 months",
+  "url": "https://labour.gov.in",
+  "texts": {
+   "en": "Construction workers like masons, labourers, carpenters, painters and plumbers can register with their State Building and Other Construction Workers Welfare Board. Registered workers get benefits such as education help for children, maternity and marriage assistance, medical aid, accident compensation and pension, depending on the state. Register at the district labour office or state labour portal with proof of 90 days of construction work.",
+   "pa": "ਮਿਸਤਰੀ, ਮਜ਼ਦੂਰ, ਤਰਖਾਣ, ਰੰਗਸਾਜ਼, ਪਲੰਬਰ ਵਰਗੇ ਉਸਾਰੀ ਕਾਮੇ ਆਪਣੇ ਰਾਜ ਦੇ ਉਸਾਰੀ ਕਿਰਤੀ ਭਲਾਈ ਬੋਰਡ ਵਿੱਚ ਨਾਮ ਦਰਜ ਕਰਵਾ ਸਕਦੇ ਹਨ। ਦਰਜ ਕਾਮਿਆਂ ਨੂੰ ਬੱਚਿਆਂ ਦੀ ਪੜ੍ਹਾਈ, ਧੀ ਦੇ ਵਿਆਹ, ਇਲਾਜ, ਹਾਦਸੇ ਅਤੇ ਪੈਨਸ਼ਨ ਵਰਗੀਆਂ ਸਹੂਲਤਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਪਿਛਲੇ ਸਾਲ ਘੱਟੋ-ਘੱਟ 90 ਦਿਨ ਉਸਾਰੀ ਦਾ ਕੰਮ ਕੀਤਾ ਹੋਵੇ ਤਾਂ ਜ਼ਿਲ੍ਹਾ ਕਿਰਤ ਦਫ਼ਤਰ ਜਾਂ ਸੇਵਾ ਕੇਂਦਰ ਰਾਹੀਂ ਅਰਜ਼ੀ ਦਿਓ।"
+  }
+ },
+ {
+  "id": "pm-internship",
+  "name": "PM Internship Scheme",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Corporate Affairs",
+  "category": "Employment & Skills",
+  "benefit": "12-month internship in top companies with monthly assistance of Rs 5,000 and a one-time grant of Rs 6,000",
+  "eligibility": "Youth aged 21-24 not in full-time education or employment, with family income below the scheme limit",
+  "url": "https://pminternship.mca.gov.in",
+  "texts": {
+   "en": "The PM Internship Scheme gives young people aged 21-24 a 12-month internship in leading companies to gain real work experience. Interns get Rs 5,000 a month and a one-time grant of Rs 6,000. Register on pminternship.mca.gov.in and apply for internships of your choice.",
+   "te": "పీఎం ఇంటర్న్‌షిప్ పథకం ద్వారా 21 నుండి 24 ఏళ్ల యువతకు దేశంలోని పెద్ద కంపెనీల్లో 12 నెలల పాటు పని నేర్చుకునే అవకాశం లభిస్తుంది. ప్రతి నెలా 5,000 రూపాయల భత్యం, ఒకసారి 6,000 రూపాయల సహాయం అందుతుంది. pminternship.mca.gov.in లో నమోదు చేసుకుని నచ్చిన ఇంటర్న్‌షిప్‌కు దరఖాస్తు చేయండి."
+  }
+ },
+ {
+  "id": "pm-kisan-maandhan",
+  "name": "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "category": "Pension & Social Security",
+  "benefit": "Pension of Rs 3,000 per month after age 60; government matches the farmer's contribution",
+  "eligibility": "Small and marginal farmers aged 18-40",
+  "url": "https://maandhan.in",
+  "texts": {
+   "en": "PM Kisan Maandhan is a pension scheme for small and marginal farmers. Join between 18 and 40, pay a small monthly amount which the government matches, and get Rs 3,000 a month after 60. Register at the nearest CSC with Aadhaar and bank passbook.",
+   "gu": "પ્રધાનમંત્રી કિસાન માનધન યોજના નાના અને સીમાંત ખેડૂતો માટેની પેન્શન યોજના છે. 18 થી 40 વર્ષની ઉંમરે જોડાઈને દર મહિને નાની રકમ ભરો, એટલી જ રકમ સરકાર પણ ભરે છે, અને 60 વર્ષ પછી દર મહિને 3,000 રૂપિયા પેન્શન મળે છે. નજીકના કોમન સર્વિસ સેન્ટર પર આધાર અને બેંક પાસબુક સાથે નોંધણી કરાવો."
+  }
+ },
+ {
+  "id": "universal-immunisation-programme",
+  "name": "Universal Immunisation Programme and Mission Indradhanush",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Health & Family Welfare",
+  "category": "Health",
+  "benefit": "Free vaccines for children and pregnant women against diseases like TB, polio, measles, diphtheria and tetanus",
+  "eligibility": "All children and pregnant women",
+  "url": "https://uwin.mohfw.gov.in",
+  "texts": {
+   "en": "Under the Universal Immunisation Programme and Mission Indradhanush, children and pregnant women get free vaccines against diseases like TB, polio, measles and tetanus. Health workers also reach children who missed doses. Visit your nearest government health centre, anganwadi or ANM, or register on the U-WIN portal.",
+   "ta": "அனைவருக்குமான தடுப்பூசித் திட்டம் மற்றும் மிஷன் இந்திரதனுஷ் மூலம் குழந்தைகளுக்கும் கர்ப்பிணிப் பெண்களுக்கும் காசநோய், போலியோ, தட்டம்மை, டெட்டனஸ் உள்ளிட்ட பல நோய்களுக்கு எதிரான தடுப்பூசிகள் இலவசமாகப் போடப்படுகின்றன. விடுபட்ட குழந்தைகளையும் தேடிச் சென்று தடுப்பூசி போடுகிறார்கள். அருகிலுள்ள அரசு சுகாதார நிலையம், அங்கன்வாடி அல்லது கிராம செவிலியரை அணுகவும்."
+  }
+ },
+ {
+  "id": "saksham-anganwadi-poshan",
+  "name": "Saksham Anganwadi and Poshan 2.0 (Anganwadi Services)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Women & Child Development",
+  "category": "Women & Child",
+  "benefit": "Free supplementary nutrition or take-home ration, growth monitoring, health check-ups and pre-school education",
+  "eligibility": "Children under 6, pregnant women and breastfeeding mothers (and adolescent girls in notified areas)",
+  "url": "https://wcd.gov.in",
+  "texts": {
+   "en": "Anganwadi centres give free nutritious food or take-home ration to children under six, pregnant women and breastfeeding mothers. Children are also weighed, checked for health and get pre-school education there. Register at your village or ward anganwadi centre.",
+   "or": "ଅଙ୍ଗନୱାଡ଼ି କେନ୍ଦ୍ରରୁ ଛଅ ବର୍ଷରୁ କମ୍ ପିଲା, ଗର୍ଭବତୀ ଓ ସ୍ତନ୍ୟପାନ କରାଉଥିବା ମାମାନଙ୍କୁ ମାଗଣାରେ ପୁଷ୍ଟିକର ଖାଦ୍ୟ ବା ଘରକୁ ନେବା ରାସନ ମିଳେ। ଏଠାରେ ପିଲାଙ୍କ ଓଜନ ମାପ, ସ୍ୱାସ୍ଥ୍ୟ ଯାଞ୍ଚ ଓ ପ୍ରାକ୍-ବିଦ୍ୟାଳୟ ଶିକ୍ଷା ମଧ୍ୟ ମିଳେ। ନିଜ ଗାଁର ଅଙ୍ଗନୱାଡ଼ି କେନ୍ଦ୍ରରେ ନାମ ଲେଖାନ୍ତୁ।"
+  }
+ },
+ {
+  "id": "pm-vidyalaxmi",
+  "name": "PM Vidyalaxmi (Education Loans)",
+  "level": "Central",
+  "state": "All India",
+  "ministry": "Ministry of Education",
+  "category": "Students & Scholarships",
+  "benefit": "Collateral-free, guarantor-free education loans, with interest subvention for lower-income families",
+  "eligibility": "Students admitted to quality higher education institutions notified under the scheme",
+  "url": "https://www.education.gov.in",
+  "texts": {
+   "en": "PM Vidyalaxmi helps students who got admission in good colleges and universities but cannot pay the fees. Banks give education loans without collateral or a guarantor, and students from lower-income families get interest relief. Apply online on the PM-Vidyalaxmi portal.",
+   "pa": "ਪੀਐਮ ਵਿਦਿਆਲਕਸ਼ਮੀ ਯੋਜਨਾ ਉਹਨਾਂ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਚੰਗੇ ਕਾਲਜਾਂ ਜਾਂ ਯੂਨੀਵਰਸਿਟੀਆਂ ਵਿੱਚ ਦਾਖ਼ਲਾ ਮਿਲਿਆ ਹੈ ਪਰ ਫੀਸ ਭਰਨ ਲਈ ਪੈਸੇ ਨਹੀਂ ਹਨ। ਇਸ ਵਿੱਚ ਬਿਨਾਂ ਕੁਝ ਗਹਿਣੇ ਰੱਖੇ ਅਤੇ ਬਿਨਾਂ ਜ਼ਮਾਨਤੀ ਦੇ ਪੜ੍ਹਾਈ ਲਈ ਕਰਜ਼ਾ ਮਿਲਦਾ ਹੈ, ਅਤੇ ਘੱਟ ਆਮਦਨ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਨੂੰ ਵਿਆਜ ਵਿੱਚ ਛੋਟ ਮਿਲਦੀ ਹੈ। PM-Vidyalaxmi ਪੋਰਟਲ 'ਤੇ ਆਨਲਾਈਨ ਅਰਜ਼ੀ ਦਿਓ।"
+  }
+ },
+ {
+  "id": "kalaignar-magalir-urimai-thogai",
+  "name": "Kalaignar Magalir Urimai Thogai",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "ministry": "Government of Tamil Nadu",
+  "category": "Women & Child",
+  "benefit": "Rs 1,000 per month to women heads of eligible families",
+  "eligibility": "Women heads of families in Tamil Nadu meeting income, land and electricity-use criteria",
+  "url": "https://kmut.tn.gov.in",
+  "texts": {
+   "en": "Kalaignar Magalir Urimai Thogai gives Rs 1,000 a month directly to the bank account of eligible women heads of families in Tamil Nadu. It recognises women's unpaid work at home and helps with household expenses. Apply through ration shop or special camps; check status on kmut.tn.gov.in.",
+   "ta": "கலைஞர் மகளிர் உரிமைத் தொகை திட்டத்தின் கீழ் தகுதியுள்ள குடும்பத் தலைவிகளுக்கு மாதம் 1,000 ரூபாய் நேரடியாக வங்கிக் கணக்கில் வழங்கப்படுகிறது. வீட்டுச் செலவுகளைச் சமாளிக்கவும் பெண்களின் பொருளாதார சுதந்திரத்திற்காகவும் இந்தத் தொகை தரப்படுகிறது. ரேஷன் கடை அல்லது சிறப்பு முகாம்கள் மூலம் விண்ணப்பிக்கலாம்; நிலையை kmut.tn.gov.in இல் பார்க்கலாம்."
+  }
+ },
+ {
+  "id": "pudhumai-penn",
+  "name": "Pudhumai Penn Scheme",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "ministry": "Government of Tamil Nadu",
+  "category": "Students & Scholarships",
+  "benefit": "Rs 1,000 per month to girl students during higher education",
+  "eligibility": "Girls who studied Classes 6-12 in Tamil Nadu government schools and are enrolled in higher education",
+  "url": "https://www.tn.gov.in",
+  "texts": {
+   "en": "Pudhumai Penn gives Rs 1,000 a month to girls who studied Classes 6-12 in government schools while they pursue college or higher education. The aim is that no girl drops out of studies for lack of money. Apply through your college on the state higher education portal.",
+   "ta": "புதுமைப் பெண் திட்டத்தில் அரசுப் பள்ளியில் 6 முதல் 12 ஆம் வகுப்பு வரை படித்த மாணவிகள் கல்லூரி அல்லது உயர்கல்வி படிக்கும்போது மாதம் 1,000 ரூபாய் பெறுகிறார்கள். பணம் இல்லாததால் பெண்கள் படிப்பை நிறுத்தக் கூடாது என்பதே நோக்கம். கல்லூரி மூலம் உயர்கல்வித் துறையின் இணையதளத்தில் விண்ணப்பிக்கலாம்."
+  }
+ },
+ {
+  "id": "tn-cm-breakfast-scheme",
+  "name": "Chief Minister's Breakfast Scheme",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "ministry": "Government of Tamil Nadu",
+  "category": "Education",
+  "benefit": "Free nutritious breakfast every school day",
+  "eligibility": "Students of Classes 1-5 in Tamil Nadu government and government-aided primary schools",
+  "url": "https://www.tn.gov.in",
+  "texts": {
+   "en": "The Chief Minister's Breakfast Scheme serves a free, hot and nutritious breakfast every school day to children in Classes 1-5 in government schools in Tamil Nadu. It ensures children do not sit hungry in class and come to school regularly. Simply enrol your child in a government school.",
+   "ta": "முதலமைச்சரின் காலை உணவுத் திட்டத்தின் கீழ் அரசுப் பள்ளிகளில் 1 முதல் 5 ஆம் வகுப்பு படிக்கும் குழந்தைகளுக்கு ஒவ்வொரு பள்ளி நாளும் சூடான, சத்தான காலை உணவு இலவசமாக வழங்கப்படுகிறது. பசியோடு வகுப்பில் உட்காரக் கூடாது, பள்ளிக்கு ஒழுங்காக வர வேண்டும் என்பதே நோக்கம். குழந்தையை அரசுப் பள்ளியில் சேர்த்தாலே போதும்."
+  }
+ },
+ {
+  "id": "kerala-kasp",
+  "name": "Karunya Arogya Suraksha Padhathi (KASP)",
+  "level": "State",
+  "state": "Kerala",
+  "ministry": "Government of Kerala (State Health Agency)",
+  "category": "Health",
+  "benefit": "Cashless hospital treatment up to Rs 5 lakh per family per year at empanelled hospitals",
+  "eligibility": "Eligible poor and vulnerable families in Kerala, including those covered under PM-JAY",
+  "url": "https://sha.kerala.gov.in",
+  "texts": {
+   "en": "KASP gives eligible families in Kerala free hospital treatment of up to Rs 5 lakh a year. Treatment is cashless at government and empanelled private hospitals. Check eligibility and get your card at an Akshaya centre or the KASP help desk in the hospital.",
+   "ml": "കാരുണ്യ ആരോഗ്യ സുരക്ഷാ പദ്ധതി പ്രകാരം അർഹരായ കുടുംബങ്ങൾക്ക് ഓരോ വർഷവും 5 ലക്ഷം രൂപ വരെ സൗജന്യ ആശുപത്രി ചികിത്സ ലഭിക്കും. സർക്കാർ ആശുപത്രികളിലും പദ്ധതിയിൽ ഉൾപ്പെട്ട സ്വകാര്യ ആശുപത്രികളിലും പണം നൽകാതെ ചികിത്സ നേടാം. അർഹത പരിശോധിക്കാനും കാർഡ് എടുക്കാനും അക്ഷയ കേന്ദ്രത്തിലോ ആശുപത്രിയിലെ KASP ഹെൽപ്‌ഡെസ്കിലോ ബന്ധപ്പെടുക."
+  }
+ },
+ {
+  "id": "kerala-life-mission",
+  "name": "LIFE Mission (Livelihood, Inclusion and Financial Empowerment)",
+  "level": "State",
+  "state": "Kerala",
+  "ministry": "Government of Kerala",
+  "category": "Housing",
+  "benefit": "Financial assistance to build a house on own land, or a flat in housing complexes for the landless",
+  "eligibility": "Homeless and landless families in Kerala included in the LIFE beneficiary list",
+  "url": "https://lifemission.kerala.gov.in",
+  "texts": {
+   "en": "LIFE Mission is Kerala's housing programme to give every homeless and landless family a safe home. Those with land get money to build a house, and those without land get homes in housing complexes. Get your name on the LIFE beneficiary list through your Gram Panchayat or municipality.",
+   "ml": "ലൈഫ് മിഷൻ ഭൂമിയില്ലാത്തവർക്കും വീടില്ലാത്തവർക്കും സുരക്ഷിതമായ വീട് നൽകാനുള്ള കേരള സർക്കാരിന്റെ ഭവന പദ്ധതിയാണ്. സ്വന്തം ഭൂമിയുള്ളവർക്ക് വീട് പണിയാൻ ധനസഹായവും ഭൂമിയില്ലാത്തവർക്ക് ഭവന സമുച്ചയങ്ങളിൽ വീടും നൽകുന്നു. ഗ്രാമപഞ്ചായത്ത് അല്ലെങ്കിൽ നഗരസഭ വഴി ലൈഫ് ഗുണഭോക്തൃ പട്ടികയിൽ പേര് ചേർക്കുക."
+  }
+ },
+ {
+  "id": "gruha-lakshmi",
+  "name": "Gruha Lakshmi",
+  "level": "State",
+  "state": "Karnataka",
+  "ministry": "Government of Karnataka (Women & Child Development)",
+  "category": "Women & Child",
+  "benefit": "Rs 2,000 per month to the woman head of the household",
+  "eligibility": "Woman head of family named on the ration card in Karnataka; she or her husband should not be an income-tax or GST payer",
+  "url": "https://sevasindhu.karnataka.gov.in",
+  "texts": {
+   "en": "Gruha Lakshmi gives Rs 2,000 every month to the woman head of the family in Karnataka, directly into her bank account. It helps with household costs and gives women financial independence. Apply with ration card and Aadhaar at Grama One, Karnataka One, Bapuji Seva Kendra or on Seva Sindhu.",
+   "kn": "ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆಯಡಿ ಕುಟುಂಬದ ಯಜಮಾನಿ ಮಹಿಳೆಗೆ ಪ್ರತಿ ತಿಂಗಳು 2,000 ರೂಪಾಯಿ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ. ಮನೆಯ ಖರ್ಚು ನಿಭಾಯಿಸಲು ಮತ್ತು ಮಹಿಳೆಯರ ಆರ್ಥಿಕ ಸ್ವಾವಲಂಬನೆಗೆ ಈ ನೆರವು. ಪಡಿತರ ಚೀಟಿ ಮತ್ತು ಆಧಾರ್‌ನೊಂದಿಗೆ ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್ ಅಥವಾ ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
+  }
+ },
+ {
+  "id": "shakti-free-bus",
+  "name": "Shakti Scheme (Free Bus Travel for Women)",
+  "level": "State",
+  "state": "Karnataka",
+  "ministry": "Government of Karnataka (Transport Department)",
+  "category": "Women & Child",
+  "benefit": "Free travel for women in state-run non-premium buses within Karnataka",
+  "eligibility": "Women (and transgender persons) resident in Karnataka",
+  "url": "https://www.karnataka.gov.in",
+  "texts": {
+   "en": "Under the Shakti scheme, women of Karnataka travel free in state-run ordinary buses within the state. It saves money on travel to work, school, hospital and market. Just show an identity card with a Karnataka address in the bus.",
+   "kn": "ಶಕ್ತಿ ಯೋಜನೆಯಡಿ ಕರ್ನಾಟಕದ ಮಹಿಳೆಯರು ರಾಜ್ಯದೊಳಗೆ ಸರ್ಕಾರಿ ಸಾರಿಗೆ ಬಸ್‌ಗಳಲ್ಲಿ (ಐಷಾರಾಮಿ ಬಸ್‌ಗಳನ್ನು ಹೊರತುಪಡಿಸಿ) ಉಚಿತವಾಗಿ ಪ್ರಯಾಣಿಸಬಹುದು. ಕೆಲಸ, ಶಾಲೆ, ಆಸ್ಪತ್ರೆ, ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗಲು ಪ್ರಯಾಣದ ಖರ್ಚು ಉಳಿಯುತ್ತದೆ. ಬಸ್‌ನಲ್ಲಿ ಕರ್ನಾಟಕದ ವಿಳಾಸವಿರುವ ಗುರುತಿನ ಚೀಟಿ ತೋರಿಸಿದರೆ ಸಾಕು."
+  }
+ },
+ {
+  "id": "ladki-bahin",
+  "name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+  "level": "State",
+  "state": "Maharashtra",
+  "ministry": "Government of Maharashtra (Women & Child Development)",
+  "category": "Women & Child",
+  "benefit": "Rs 1,500 per month directly into the bank account",
+  "eligibility": "Women of Maharashtra aged 21-65 with family income up to Rs 2.5 lakh per year, as per scheme rules",
+  "url": "https://ladakibahin.maharashtra.gov.in",
+  "texts": {
+   "en": "Majhi Ladki Bahin gives eligible women of Maharashtra aged 21-65 Rs 1,500 a month in their bank account. Family income should be below Rs 2.5 lakh a year. Apply via the official portal, the Nari Shakti Doot app, or through anganwadi workers and Setu centres.",
+   "mr": "मुख्यमंत्री माझी लाडकी बहीण योजनेत महाराष्ट्रातील २१ ते ६५ वयोगटातील पात्र महिलांना दरमहा १,५०० रुपये थेट बँक खात्यात मिळतात. कुटुंबाचे वार्षिक उत्पन्न २.५ लाख रुपयांपेक्षा कमी असावे. अधिकृत पोर्टल, नारी शक्ती दूत ॲप किंवा अंगणवाडी सेविका व सेतू केंद्रामार्फत अर्ज करा."
+  }
+ },
+ {
+  "id": "mjpjay",
+  "name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+  "level": "State",
+  "state": "Maharashtra",
+  "ministry": "Government of Maharashtra (Public Health Department)",
+  "category": "Health",
+  "benefit": "Cashless treatment for listed surgeries and therapies at empanelled hospitals, integrated with AB PM-JAY",
+  "eligibility": "Families in Maharashtra holding eligible ration cards and other notified categories",
+  "url": "https://www.jeevandayee.gov.in",
+  "texts": {
+   "en": "MJPJAY gives eligible families in Maharashtra free, cashless treatment for major illnesses and surgeries at empanelled government and private hospitals. It runs together with Ayushman Bharat PM-JAY. Contact the Arogyamitra at the nearest empanelled hospital with your ration card and Aadhaar.",
+   "mr": "महात्मा ज्योतिराव फुले जन आरोग्य योजनेत महाराष्ट्रातील पात्र कुटुंबांना मोठ्या आजारांवरील शस्त्रक्रिया व उपचार अंगीकृत सरकारी आणि खाजगी रुग्णालयांत मोफत मिळतात. ही योजना आयुष्मान भारत योजनेसोबत एकत्र राबवली जाते. रेशन कार्ड व आधार घेऊन जवळच्या अंगीकृत रुग्णालयातील आरोग्यमित्राशी संपर्क साधा."
+  }
+ },
+ {
+  "id": "lakshmir-bhandar",
+  "name": "Lakshmir Bhandar",
+  "level": "State",
+  "state": "West Bengal",
+  "ministry": "Government of West Bengal (Women & Child Development and Social Welfare)",
+  "category": "Women & Child",
+  "benefit": "Monthly cash support for women paid to the bank account, with a higher amount for SC/ST women",
+  "eligibility": "Women aged 25-60 resident in West Bengal, not in permanent government employment",
+  "url": "https://wb.gov.in",
+  "texts": {
+   "en": "Lakshmir Bhandar gives women of West Bengal aged 25-60 monthly cash support directly in their bank account, with a higher amount for SC/ST women. It helps with household costs and puts money in women's own hands. Apply at a Duare Sarkar camp or the block or municipality office.",
+   "bn": "লক্ষ্মীর ভান্ডার প্রকল্পে পশ্চিমবঙ্গের ২৫ থেকে ৬০ বছর বয়সী মহিলারা প্রতি মাসে সরাসরি ব্যাঙ্ক অ্যাকাউন্টে টাকা পান; তফসিলি জাতি ও উপজাতির মহিলারা একটু বেশি পান। সংসারের খরচ চালাতে ও মহিলাদের হাতে নিজের টাকা রাখতে এই সাহায্য। দুয়ারে সরকার শিবিরে বা ব্লক ও পৌরসভা অফিসে আবেদন করুন।"
+  }
+ },
+ {
+  "id": "kanyashree",
+  "name": "Kanyashree Prakalpa",
+  "level": "State",
+  "state": "West Bengal",
+  "ministry": "Government of West Bengal (Women & Child Development and Social Welfare)",
+  "category": "Students & Scholarships",
+  "benefit": "Annual scholarship for school-going girls aged 13-18 and a one-time grant of Rs 25,000 at 18 if unmarried and studying",
+  "eligibility": "Unmarried girls aged 13-19 in West Bengal enrolled in education or training",
+  "url": "https://wbkanyashree.gov.in",
+  "texts": {
+   "en": "Kanyashree helps girls in West Bengal stay in school and avoid early marriage. Girls aged 13-18 get a yearly scholarship, and at 18, if unmarried and still studying, they get a one-time Rs 25,000. Apply through your school or college.",
+   "bn": "কন্যাশ্রী প্রকল্প মেয়েদের পড়াশোনা চালিয়ে যেতে আর কম বয়সে বিয়ে আটকাতে সাহায্য করে। ১৩ থেকে ১৮ বছরের ছাত্রীরা প্রতি বছর বৃত্তি পায়, আর ১৮ বছর বয়সে অবিবাহিত থেকে পড়াশোনা চালিয়ে গেলে এককালীন ২৫,০০০ টাকা পায়। নিজের স্কুল বা কলেজের মাধ্যমে আবেদন করুন।"
+  }
+ },
+ {
+  "id": "krishak-bandhu",
+  "name": "Krishak Bandhu",
+  "level": "State",
+  "state": "West Bengal",
+  "ministry": "Government of West Bengal (Agriculture Department)",
+  "category": "Agriculture",
+  "benefit": "Annual financial assistance to farmers based on land held, and Rs 2 lakh to the family if a farmer aged 18-60 dies",
+  "eligibility": "Farmers and recorded sharecroppers (bargadars) of West Bengal",
+  "url": "https://krishakbandhu.net",
+  "texts": {
+   "en": "Krishak Bandhu gives farmers and recorded sharecroppers in West Bengal yearly financial help based on their land, to meet cultivation costs. If a farmer aged 18-60 dies, the family gets Rs 2 lakh. Apply at the agriculture office, a Duare Sarkar camp or krishakbandhu.net.",
+   "bn": "কৃষক বন্ধু প্রকল্পে পশ্চিমবঙ্গের কৃষক ও নথিভুক্ত বর্গাদাররা জমির পরিমাণ অনুযায়ী বছরে আর্থিক সাহায্য পান, যা চাষের খরচ জোগাতে কাজে লাগে। ১৮ থেকে ৬০ বছর বয়সী কৃষকের মৃত্যু হলে পরিবার ২ লক্ষ টাকা পায়। কৃষি দপ্তরের অফিস, দুয়ারে সরকার শিবির বা krishakbandhu.net-এ আবেদন করুন।"
+  }
+ },
+ {
+  "id": "subhadra",
+  "name": "Subhadra Yojana",
+  "level": "State",
+  "state": "Odisha",
+  "ministry": "Government of Odisha (Women & Child Development and Mission Shakti)",
+  "category": "Women & Child",
+  "benefit": "Rs 50,000 over five years (Rs 10,000 a year in two instalments) to eligible women",
+  "eligibility": "Women of Odisha aged 21-60; excludes families of income-tax payers, government employees and certain other categories",
+  "url": "https://subhadra.odisha.gov.in",
+  "texts": {
+   "en": "Subhadra gives eligible women of Odisha aged 21-60 a total of Rs 50,000 over five years, paid as Rs 10,000 a year in two instalments directly to the bank account. The aim is to make women financially independent. Apply at the anganwadi centre, block office, Mo Seba Kendra or the Subhadra portal.",
+   "or": "ସୁଭଦ୍ରା ଯୋଜନାରେ ଓଡ଼ିଶାର ୨୧ରୁ ୬୦ ବର୍ଷ ବୟସର ଯୋଗ୍ୟ ମହିଳାମାନେ ପାଞ୍ଚ ବର୍ଷରେ ମୋଟ ୫୦,୦୦୦ ଟଙ୍କା ପାଆନ୍ତି, ପ୍ରତି ବର୍ଷ ୧୦,୦୦୦ ଟଙ୍କା ଦୁଇ କିସ୍ତିରେ ସିଧାସଳଖ ବ୍ୟାଙ୍କ ଖାତାକୁ। ମହିଳାମାନଙ୍କୁ ଆର୍ଥିକ ଭାବେ ସ୍ୱାବଲମ୍ବୀ କରିବା ଏହାର ଉଦ୍ଦେଶ୍ୟ। ଅଙ୍ଗନୱାଡ଼ି କେନ୍ଦ୍ର, ବ୍ଲକ୍ ଅଫିସ୍, ମୋ ସେବା କେନ୍ଦ୍ର ବା ସୁଭଦ୍ରା ପୋର୍ଟାଲରେ ଆବେଦନ କରନ୍ତୁ।"
+  }
+ },
+ {
+  "id": "madhu-babu-pension",
+  "name": "Madhu Babu Pension Yojana",
+  "level": "State",
+  "state": "Odisha",
+  "ministry": "Government of Odisha (Social Security & Empowerment of Persons with Disabilities Department)",
+  "category": "Pension & Social Security",
+  "benefit": "Monthly pension for the elderly, widows and persons with disability",
+  "eligibility": "Elderly (60+), widows and persons with disability in Odisha meeting the income criteria",
+  "url": "https://ssepd.odisha.gov.in",
+  "texts": {
+   "en": "Madhu Babu Pension Yojana gives a monthly pension to poor elderly people, widows and persons with disabilities in Odisha. It helps them meet daily needs in old age or difficult times. Apply at the Gram Panchayat, block or municipality office.",
+   "or": "ମଧୁବାବୁ ପେନସନ ଯୋଜନାରେ ଓଡ଼ିଶାର ଗରିବ ବୃଦ୍ଧ, ବିଧବା ଓ ଭିନ୍ନକ୍ଷମ ବ୍ୟକ୍ତିମାନେ ପ୍ରତି ମାସରେ ପେନସନ ପାଆନ୍ତି। ବୁଢ଼ା ବୟସରେ ବା ଅସହାୟ ଅବସ୍ଥାରେ ଦୈନନ୍ଦିନ ଖର୍ଚ୍ଚ ଚଳାଇବାରେ ଏହା ସାହାଯ୍ୟ କରେ। ଗ୍ରାମ ପଞ୍ଚାୟତ, ବ୍ଲକ୍ ବା ପୌରପାଳିକା କାର୍ଯ୍ୟାଳୟରେ ଆବେଦନ କରନ୍ତୁ।"
+  }
+ },
+ {
+  "id": "rythu-bharosa",
+  "name": "Rythu Bharosa (formerly Rythu Bandhu)",
+  "level": "State",
+  "state": "Telangana",
+  "ministry": "Government of Telangana (Agriculture Department)",
+  "category": "Agriculture",
+  "benefit": "Per-acre investment support to farmers for cultivation, paid directly into bank accounts",
+  "eligibility": "Farmers in Telangana owning cultivable land, as per current state guidelines",
+  "url": "https://www.telangana.gov.in",
+  "texts": {
+   "en": "Rythu Bharosa, which replaced Rythu Bandhu, gives Telangana farmers investment support per acre of cultivable land, paid directly to their bank accounts. The money helps buy seeds and fertiliser and meet cultivation costs. Contact your mandal agriculture officer for details.",
+   "te": "రైతు భరోసా (గతంలో రైతు బంధు) పథకం ద్వారా తెలంగాణ ప్రభుత్వం సాగు భూమి ఉన్న రైతులకు పెట్టుబడి సాయంగా ఎకరానికి నిర్ణీత మొత్తాన్ని నేరుగా బ్యాంక్ ఖాతాలో జమ చేస్తుంది. విత్తనాలు, ఎరువులు, సాగు ఖర్చులకు ఈ డబ్బు ఉపయోగపడుతుంది. వివరాల కోసం మీ మండల వ్యవసాయ అధికారిని సంప్రదించండి."
+  }
+ },
+ {
+  "id": "kalyana-lakshmi-shaadi-mubarak",
+  "name": "Kalyana Lakshmi / Shaadi Mubarak",
+  "level": "State",
+  "state": "Telangana",
+  "ministry": "Government of Telangana",
+  "category": "Women & Child",
+  "benefit": "One-time assistance of Rs 1,00,116 for the marriage of a daughter",
+  "eligibility": "Brides aged 18+ from SC, ST, BC, EBC and minority families in Telangana within the income limit",
+  "url": "https://telanganaepass.cgg.gov.in",
+  "texts": {
+   "en": "Kalyana Lakshmi and Shaadi Mubarak give Rs 1,00,116 to poor families in Telangana for a daughter's marriage. It saves families from debt and discourages child marriage, as the bride must be at least 18. Apply online on the Telangana ePASS portal or at a MeeSeva centre.",
+   "te": "కళ్యాణ లక్ష్మి / షాదీ ముబారక్ పథకం కింద తెలంగాణలో పేద కుటుంబాల ఆడపిల్లల పెళ్లికి ప్రభుత్వం 1,00,116 రూపాయల ఆర్థిక సాయం ఇస్తుంది. పెళ్లి ఖర్చుల కోసం అప్పుల పాలు కాకుండా, బాల్య వివాహాలు జరగకుండా ఉండటం దీని లక్ష్యం. వధువు వయస్సు 18 ఏళ్లు నిండాలి; ePASS పోర్టల్‌లో లేదా మీసేవా కేంద్రంలో దరఖాస్తు చేయండి."
+  }
+ },
+ {
+  "id": "ntr-bharosa-pension",
+  "name": "NTR Bharosa Pension Scheme",
+  "level": "State",
+  "state": "Andhra Pradesh",
+  "ministry": "Government of Andhra Pradesh (SERP)",
+  "category": "Pension & Social Security",
+  "benefit": "Monthly social security pension (Rs 4,000 for elderly, widows and many other categories; higher for persons with disability and the seriously ill)",
+  "eligibility": "Elderly, widows, persons with disability, single women, weavers, toddy tappers, fishermen and other notified categories in Andhra Pradesh",
+  "url": "https://sspensions.ap.gov.in",
+  "texts": {
+   "en": "NTR Bharosa gives monthly pensions to the elderly, widows, single women, persons with disabilities, weavers and other vulnerable groups in Andhra Pradesh. Secretariat staff deliver the pension at home at the start of each month. Apply for a new pension at your village or ward secretariat.",
+   "te": "ఎన్టీఆర్ భరోసా పింఛన్ పథకం ద్వారా ఆంధ్రప్రదేశ్‌లో వృద్ధులు, వితంతువులు, ఒంటరి మహిళలు, దివ్యాంగులు, చేనేత కార్మికులు వంటి వారికి ప్రతి నెలా పింఛన్ అందుతుంది. సచివాలయ సిబ్బంది నెల మొదట్లో ఇంటికే వచ్చి పింఛన్ అందజేస్తారు. కొత్త పింఛన్ కోసం గ్రామ లేదా వార్డు సచివాలయంలో దరఖాస్తు చేయండి."
+  }
+ },
+ {
+  "id": "vahli-dikri",
+  "name": "Vahli Dikri Yojana",
+  "level": "State",
+  "state": "Gujarat",
+  "ministry": "Government of Gujarat (Women & Child Development)",
+  "category": "Women & Child",
+  "benefit": "Rs 1,10,000 in three stages: at Class 1 admission, at Class 9 admission, and at age 18 for higher education or marriage",
+  "eligibility": "First two daughters born on or after 2 August 2019 in Gujarat families with annual income up to Rs 2 lakh",
+  "url": "https://wcd.gujarat.gov.in",
+  "texts": {
+   "en": "Vahli Dikri Yojana encourages the birth and education of daughters in Gujarat. The first two daughters of a family receive a total of Rs 1,10,000 in three stages: at Class 1 admission, Class 9 admission and at age 18. Apply at the Gram Panchayat, anganwadi or the district Women and Child Officer's office.",
+   "gu": "વહાલી દીકરી યોજના ગુજરાતમાં દીકરીઓના જન્મ અને ભણતરને પ્રોત્સાહન આપે છે. પરિવારની પ્રથમ બે દીકરીઓને ધોરણ 1માં પ્રવેશ, ધોરણ 9માં પ્રવેશ અને 18 વર્ષની ઉંમરે, એમ ત્રણ તબક્કામાં કુલ 1,10,000 રૂપિયા મળે છે. ગ્રામ પંચાયત, આંગણવાડી કે મહિલા અને બાળ અધિકારીની કચેરીમાં અરજી કરો."
+  }
+ },
+ {
+  "id": "namo-lakshmi",
+  "name": "Namo Lakshmi Yojana",
+  "level": "State",
+  "state": "Gujarat",
+  "ministry": "Government of Gujarat (Education Department)",
+  "category": "Students & Scholarships",
+  "benefit": "Financial assistance to girl students during Classes 9-12 to complete secondary schooling",
+  "eligibility": "Girl students of Classes 9-12 in eligible schools in Gujarat, as per income criteria",
+  "url": "https://www.gujaratindia.gov.in",
+  "texts": {
+   "en": "Namo Lakshmi Yojana gives financial help to girls studying in Classes 9-12 in Gujarat so they do not drop out of school. It also aims to improve their nutrition and health. Applications are made through the school.",
+   "gu": "નમો લક્ષ્મી યોજના હેઠળ ગુજરાતમાં ધોરણ 9 થી 12માં ભણતી દીકરીઓને ભણતર ચાલુ રાખવા માટે આર્થિક સહાય મળે છે. પૈસાની તંગીને કારણે દીકરીઓ શાળા ન છોડે અને તેમના પોષણ અને આરોગ્યમાં સુધારો થાય તે હેતુ છે. અરજી તમારી શાળા મારફતે થાય છે."
+  }
+ },
+ {
+  "id": "ashirwad-punjab",
+  "name": "Ashirwad Scheme",
+  "level": "State",
+  "state": "Punjab",
+  "ministry": "Government of Punjab (Social Justice, Empowerment & Minorities Department)",
+  "category": "Women & Child",
+  "benefit": "Financial assistance for the marriage of daughters of poor families",
+  "eligibility": "SC, BC and economically weaker families of Punjab within the income limit",
+  "url": "https://punjab.gov.in",
+  "texts": {
+   "en": "The Ashirwad Scheme gives financial help from the Punjab government for the marriage of daughters from SC, backward class and poor families. The money comes directly to the bank account so families do not have to take loans for wedding expenses. Apply through a Sewa Kendra or the district welfare office.",
+   "pa": "ਆਸ਼ੀਰਵਾਦ ਸਕੀਮ ਹੇਠ ਪੰਜਾਬ ਸਰਕਾਰ ਅਨੁਸੂਚਿਤ ਜਾਤੀ, ਪਛੜੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਅਤੇ ਗਰੀਬ ਪਰਿਵਾਰਾਂ ਦੀਆਂ ਧੀਆਂ ਦੇ ਵਿਆਹ ਲਈ ਮਾਲੀ ਮਦਦ ਦਿੰਦੀ ਹੈ। ਇਹ ਪੈਸਾ ਸਿੱਧਾ ਬੈਂਕ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ ਤਾਂ ਜੋ ਵਿਆਹ ਦੇ ਖਰਚ ਲਈ ਕਰਜ਼ਾ ਨਾ ਚੁੱਕਣਾ ਪਵੇ। ਸੇਵਾ ਕੇਂਦਰ ਜਾਂ ਜ਼ਿਲ੍ਹਾ ਭਲਾਈ ਦਫ਼ਤਰ ਰਾਹੀਂ ਅਰਜ਼ੀ ਦਿਓ।"
+  }
+ },
+ {
+  "id": "rajasthan-maa-yojana",
+  "name": "Mukhyamantri Ayushman Arogya (MAA) Yojana (formerly Chiranjeevi)",
+  "level": "State",
+  "state": "Rajasthan",
+  "ministry": "Government of Rajasthan (Medical, Health & Family Welfare)",
+  "category": "Health",
+  "benefit": "Cashless treatment at government and empanelled private hospitals for listed illnesses and surgeries",
+  "eligibility": "Families of Rajasthan; free for NFSA/SECC families and other notified groups, others can join by paying the premium",
+  "url": "https://health.rajasthan.gov.in",
+  "texts": {
+   "en": "The MAA Yojana, earlier called Chiranjeevi, gives families in Rajasthan cashless treatment for serious illnesses and surgeries at government and empanelled private hospitals. It is free for poor and food-security families, and others can join by paying a premium. Register with your Jan Aadhaar card at an e-Mitra centre.",
+   "hi": "मुख्यमंत्री आयुष्मान आरोग्य (मा) योजना, जो पहले चिरंजीवी योजना थी, राजस्थान के परिवारों को बड़ी बीमारी और ऑपरेशन का इलाज सरकारी और जुड़े हुए निजी अस्पतालों में बिना पैसे दिए कराती है। गरीब और खाद्य सुरक्षा वाले परिवारों के लिए यह मुफ्त है, बाकी परिवार तय प्रीमियम देकर जुड़ सकते हैं। जन आधार कार्ड के साथ ई-मित्र केंद्र पर पंजीकरण कराएँ।"
+  }
+ },
+ {
+  "id": "kanya-sumangala",
+  "name": "Mukhyamantri Kanya Sumangala Yojana",
+  "level": "State",
+  "state": "Uttar Pradesh",
+  "ministry": "Government of Uttar Pradesh (Women Welfare Department)",
+  "category": "Women & Child",
+  "benefit": "Financial assistance for a daughter paid in six stages, from birth to admission in graduation or diploma",
+  "eligibility": "Up to two daughters per family resident in Uttar Pradesh with annual family income up to Rs 3 lakh",
+  "url": "https://mksy.up.gov.in",
+  "texts": {
+   "en": "Kanya Sumangala Yojana supports the birth, vaccination and education of daughters in Uttar Pradesh. Money is paid in six stages, from birth and vaccination through admission in Classes 1, 6 and 9 and into graduation or diploma after Class 12. Apply online at mksy.up.gov.in.",
+   "hi": "मुख्यमंत्री कन्या सुमंगला योजना उत्तर प्रदेश में बेटियों के जन्म, टीकाकरण और पढ़ाई को बढ़ावा देती है। बेटी के जन्म से लेकर टीके, कक्षा 1, 6, 9 में दाखिले और 12वीं के बाद स्नातक या डिप्लोमा में दाखिले तक छह किस्तों में पैसा सीधे बैंक खाते में आता है। mksy.up.gov.in पर ऑनलाइन आवेदन करें।"
+  }
+ },
+ {
+  "id": "bihar-student-credit-card",
+  "name": "Bihar Student Credit Card Yojana",
+  "level": "State",
+  "state": "Bihar",
+  "ministry": "Government of Bihar (Education Department)",
+  "category": "Students & Scholarships",
+  "benefit": "Education loan up to Rs 4 lakh for higher studies at low interest",
+  "eligibility": "Students of Bihar who have passed Class 12 and are enrolled in higher education, within the age limit",
+  "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
+  "texts": {
+   "en": "The Bihar Student Credit Card gives students who have passed Class 12 an education loan of up to Rs 4 lakh at low interest for higher studies such as engineering, medicine or graduation. It ensures lack of money does not stop education. Apply online on the 7 Nishchay portal and submit documents at the district DRCC.",
+   "hi": "बिहार स्टूडेंट क्रेडिट कार्ड योजना में 12वीं पास विद्यार्थियों को आगे की पढ़ाई, जैसे इंजीनियरिंग, मेडिकल, ग्रेजुएशन या अन्य कोर्स, के लिए 4 लाख रुपये तक का शिक्षा ऋण बहुत कम ब्याज पर मिलता है। पैसे की कमी से पढ़ाई न छूटे, यही इसका मकसद है। 7 निश्चय पोर्टल पर ऑनलाइन आवेदन करें और ज़िले के DRCC केंद्र पर कागज़ात जमा करें।"
+  }
+ },
+ {
+  "id": "orunodoi",
+  "name": "Orunodoi Scheme",
+  "level": "State",
+  "state": "Assam",
+  "ministry": "Government of Assam (Finance Department)",
+  "category": "Women & Child",
+  "benefit": "Monthly direct cash transfer to the woman of poor families",
+  "eligibility": "Economically weak families in Assam; benefit paid to the woman member of the household",
+  "url": "https://assam.gov.in",
+  "texts": {
+   "en": "Orunodoi gives poor families in Assam a monthly cash transfer paid directly into the bank account of the woman of the household. The money helps buy medicines, food and other daily needs. Contact your local government office or Gaon Panchayat to apply.",
+   "as": "অৰুণোদয় আঁচনিৰ জৰিয়তে অসম চৰকাৰে দুখীয়া পৰিয়ালৰ মহিলাসকলক প্ৰতি মাহে পোনপটীয়াকৈ বেংক একাউণ্টলৈ ধন প্ৰদান কৰে। এই ধনেৰে ঔষধ, খাদ্য সামগ্ৰী আদি ঘৰুৱা প্ৰয়োজন পূৰণ কৰাত সহায় হয়। আবেদনৰ বাবে আপোনাৰ অঞ্চলৰ চৰকাৰী কাৰ্যালয় বা গাঁও পঞ্চায়তৰ সৈতে যোগাযোগ কৰক।"
+  }
+ },
+ {
+  "id": "nijut-moina",
+  "name": "Nijut Moina",
+  "level": "State",
+  "state": "Assam",
+  "ministry": "Government of Assam (Education Department)",
+  "category": "Students & Scholarships",
+  "benefit": "Monthly stipend to girl students in higher secondary, degree and post-graduate courses",
+  "eligibility": "Unmarried girl students of Assam in Class 11, degree and PG courses, as per family income and other criteria",
+  "url": "https://assam.gov.in",
+  "texts": {
+   "en": "Nijut Moina gives a monthly stipend to unmarried girl students in Assam studying in Class 11, degree and post-graduate courses. It aims to keep girls in education and prevent child marriage. Apply online through your school or college.",
+   "as": "নিযুত মইনা আঁচনিৰ অধীনত অসমৰ উচ্চতৰ মাধ্যমিক, স্নাতক আৰু স্নাতকোত্তৰ পৰ্যায়ত পঢ়া অবিবাহিত ছাত্ৰীসকলে প্ৰতি মাহে বৃত্তি পায়। ছোৱালীৰ পঢ়া-শুনা আগবঢ়াই নিয়া আৰু বাল্যবিবাহ ৰোধ কৰাই ইয়াৰ লক্ষ্য। নিজৰ শিক্ষানুষ্ঠানৰ জৰিয়তে অনলাইনত আবেদন কৰক।"
+  }
+ }
+]

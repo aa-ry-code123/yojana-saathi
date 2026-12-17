@@ -1,0 +1,9 @@
+{
+  "name": "yojana-saathi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cross-lingual government scheme finder powered only by BharatGen Param 2 Embedding. No npm dependencies: the local server is PowerShell, the Vercel function uses built-in fetch.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": {}
+}
